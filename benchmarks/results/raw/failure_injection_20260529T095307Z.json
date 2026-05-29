@@ -1,0 +1,129 @@
+{
+  "benchmark": "narrow_failure_injection",
+  "cases": [
+    {
+      "case_id": "corrupted_reservation_amount",
+      "conservative_behavior_observed": true,
+      "evidence": {
+        "corrupted_record_remaining": true,
+        "error": "Corrupted reservation amount detected (intent=intent-corrupt, value='not-a-decimal'): [<class 'decimal.ConversionSyntax'>]"
+      },
+      "expected_conservative_behavior": "reserved total calculation raises instead of silently undercounting",
+      "injected_failure": "fund reservation amount is non-decimal",
+      "limitation": "This evaluates one corrupted field in the local reservation service.",
+      "observed_behavior": "raised ValueError",
+      "requires_manual_recovery": true,
+      "unresolved_state_observed": true
+    },
+    {
+      "case_id": "missing_budget_reservation_record",
+      "conservative_behavior_observed": true,
+      "evidence": {
+        "committed_counter_after_commit_attempt": null,
+        "error": "BudgetGuard commit failed for wallet <unknown>; refusing to continue silently.",
+        "reservation_record_deleted": true,
+        "reserved_counter_after_commit_attempt": "10.00"
+      },
+      "expected_conservative_behavior": "commit raises instead of silently committing or losing accounting state",
+      "injected_failure": "budget reservation record deleted before commit",
+      "limitation": "This intentionally leaves a local reserved counter requiring manual reconciliation.",
+      "observed_behavior": "commit raised and reserved counter remained unresolved",
+      "requires_manual_recovery": true,
+      "unresolved_state_observed": true
+    },
+    {
+      "case_id": "outcome_unknown_retains_reservation",
+      "conservative_behavior_observed": true,
+      "evidence": {
+        "idempotency_key": "failure-unknown-549cc6e18023467db7223fd330fd5ac6",
+        "intent_id": "da135b44-65be-4e79-988e-b73003028360",
+        "intent_status": "requires_settlement_check",
+        "pending_ledger_status": "outcome_unknown",
+        "pending_settlement_count": 1,
+        "replay_blocked": true,
+        "reserved_total": "10.00",
+        "result_status": "outcome_unknown",
+        "router_attempts": 1,
+        "run_id": "549cc6e18023467db7223fd330fd5ac6",
+        "wallet_id": "wallet-unknown-failure-549cc6e18023467db7223fd330fd5ac6"
+      },
+      "expected_conservative_behavior": "intent moves to settlement check, reservation remains, immediate replay is blocked",
+      "injected_failure": "provider result is ambiguous after possible submission",
+      "limitation": "This uses mocked provider ambiguity, not authoritative live payment reconciliation.",
+      "observed_behavior": "unknown state retained and replay blocked",
+      "requires_manual_recovery": true,
+      "unresolved_state_observed": true
+    },
+    {
+      "case_id": "ledger_update_failure_after_provider_success",
+      "conservative_behavior_observed": true,
+      "evidence": {
+        "error": "injected ledger update failure",
+        "idempotency_key": "failure-ledger-e155ce3df13e423f9c0648ec28e8f219",
+        "ledger_row_count": 1,
+        "ledger_statuses_after_failure": [
+          "pending"
+        ],
+        "raised": true,
+        "run_id": "e155ce3df13e423f9c0648ec28e8f219",
+        "wallet_id": "wallet-ledger-update-failure"
+      },
+      "expected_conservative_behavior": "client does not return a successful payment result when local ledger update fails",
+      "injected_failure": "storage update fails after mocked provider success",
+      "limitation": "This simulates local storage failure after mocked provider success; it does not prove provider reconciliation or automatic recovery.",
+      "observed_behavior": "exception raised; local ledger remains pre-update",
+      "requires_manual_recovery": true,
+      "unresolved_state_observed": true
+    }
+  ],
+  "completed_at": "2026-05-29T09:53:07.012129+00:00",
+  "config": {
+    "artifact_package": "omniclaw",
+    "artifact_requirement": "omniclaw==0.0.8",
+    "artifact_source": "PyPI",
+    "artifact_version": "0.0.8",
+    "benchmark_schema_version": "failure_injection.v2",
+    "command_argv": [
+      "benchmarks/scenarios/failure_injection.py"
+    ],
+    "dependency_snapshot": {
+      "installed_distributions_count": 90,
+      "installed_distributions_sha256": "b2e1bb9f5fbfa1ed931d8f6a2499f1e110c1290e699fb61d01919a2bb671835c",
+      "selected_package_versions": {
+        "aiohttp": "3.13.5",
+        "eth-account": "0.13.7",
+        "httpx": "0.28.1",
+        "pydantic": "2.12.0",
+        "redis": "7.1.0",
+        "web3": "7.16.0"
+      }
+    },
+    "live_settlement": false,
+    "output_dir": "benchmarks/results/raw",
+    "run_id_kind": "uuid_for_storage_isolation_only",
+    "scenario_path": "benchmarks/scenarios/failure_injection.py",
+    "scenario_sha256": "d0f81ee29b2c4d582877c38d852d8b8dbccfc48555a31252b78cbc5241a9d5e0",
+    "storage_backend": "in_memory_and_injected_memory"
+  },
+  "environment": {
+    "cpu_count": 4,
+    "machine": "x86_64",
+    "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.41",
+    "processor": "",
+    "python": "3.12.13 (main, May 19 2026, 23:48:44) [GCC 14.2.0]"
+  },
+  "limitations": [
+    "These are local synthetic failure injections, not live payment failures.",
+    "The benchmark does not prove crash recovery, distributed recovery, or automatic reconciliation.",
+    "Unresolved states are reported as manual-recovery limitations, not hidden successes.",
+    "Provider success is mocked; no external payment rail is used."
+  ],
+  "started_at": "2026-05-29T09:53:06.900300+00:00",
+  "summary": {
+    "conservative_behavior_observed": 4,
+    "oracle_failures": 0,
+    "requires_manual_recovery": 4,
+    "total_cases": 4,
+    "unresolved_state_observed": 4
+  }
+}

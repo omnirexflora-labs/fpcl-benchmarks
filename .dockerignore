@@ -1,0 +1,9 @@
+.bench-venv/
+.venv/
+.git/
+__pycache__/
+*.pyc
+benchmarks/results/raw/*.json
+benchmarks/results/processed/*.csv
+benchmarks/reports/tables/*.md
+benchmarks/reports/figures/*.svg

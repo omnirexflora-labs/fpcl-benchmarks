@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="706" viewBox="0 0 1180 706" role="img">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;font-size:12px;fill:#222}.title{font-size:17px;font-weight:700}.subtitle{font-size:11px;fill:#555}.small{font-size:10px;fill:#555}.axis{stroke:#333;stroke-width:1}.grid{stroke:#e5e7eb;stroke-width:1}.value{font-size:11px;font-weight:700}</style>
+<text x="28" y="32" class="title">Authorization Outcomes by Worker Count</text>
+<text x="28" y="51" class="subtitle">Stacked mean counts by condition; single-process asyncio benchmark.</text>
+<rect x="390" y="52" width="12" height="12" fill="#2f6f4e"/>
+<text x="408" y="62" class="small">success</text>
+<rect x="510" y="52" width="12" height="12" fill="#d89b2b"/>
+<text x="528" y="62" class="small">rejected</text>
+<rect x="630" y="52" width="12" height="12" fill="#b33f3f"/>
+<text x="648" y="62" class="small">exception</text>
+<text x="28.0" y="103.0">Synthetic check-only, 10 workers</text>
+<rect x="390.0" y="86" width="61.0" height="24" fill="#2f6f4e"/>
+<rect x="451.0" y="86" width="0.0" height="24" fill="#d89b2b"/>
+<rect x="451.0" y="86" width="0.0" height="24" fill="#b33f3f"/>
+<text x="459.0" y="103" text-anchor="start" class="value">10.0</text>
+<text x="28.0" y="147.0">Synthetic check-only, 20 workers</text>
+<rect x="390.0" y="130" width="122.0" height="24" fill="#2f6f4e"/>
+<rect x="512.0" y="130" width="0.0" height="24" fill="#d89b2b"/>
+<rect x="512.0" y="130" width="0.0" height="24" fill="#b33f3f"/>
+<text x="520.0" y="147" text-anchor="start" class="value">20.0</text>
+<text x="28.0" y="191.0">Synthetic check-only, 50 workers</text>
+<rect x="390.0" y="174" width="305.0" height="24" fill="#2f6f4e"/>
+<rect x="695.0" y="174" width="0.0" height="24" fill="#d89b2b"/>
+<rect x="695.0" y="174" width="0.0" height="24" fill="#b33f3f"/>
+<text x="703.0" y="191" text-anchor="start" class="value">50.0</text>
+<text x="28.0" y="235.0">Synthetic check-only, 100 workers</text>
+<rect x="390.0" y="218" width="610.0" height="24" fill="#2f6f4e"/>
+<rect x="1000.0" y="218" width="0.0" height="24" fill="#d89b2b"/>
+<rect x="1000.0" y="218" width="0.0" height="24" fill="#b33f3f"/>
+<text x="992.0" y="235" text-anchor="end" class="value" style="fill:white">100.0</text>
+<text x="28.0" y="279.0">OmniClaw memory, 10 workers</text>
+<rect x="390.0" y="262" width="61.0" height="24" fill="#2f6f4e"/>
+<rect x="451.0" y="262" width="0.0" height="24" fill="#d89b2b"/>
+<rect x="451.0" y="262" width="0.0" height="24" fill="#b33f3f"/>
+<text x="459.0" y="279" text-anchor="start" class="value">10.0</text>
+<text x="28.0" y="323.0">OmniClaw memory, 20 workers</text>
+<rect x="390.0" y="306" width="97.6" height="24" fill="#2f6f4e"/>
+<rect x="487.6" y="306" width="24.4" height="24" fill="#d89b2b"/>
+<rect x="512.0" y="306" width="0.0" height="24" fill="#b33f3f"/>
+<text x="520.0" y="323" text-anchor="start" class="value">20.0</text>
+<text x="28.0" y="367.0">OmniClaw memory, 50 workers</text>
+<rect x="390.0" y="350" width="97.6" height="24" fill="#2f6f4e"/>
+<rect x="487.6" y="350" width="207.4" height="24" fill="#d89b2b"/>
+<rect x="695.0" y="350" width="0.0" height="24" fill="#b33f3f"/>
+<text x="703.0" y="367" text-anchor="start" class="value">50.0</text>
+<text x="28.0" y="411.0">OmniClaw memory, 100 workers</text>
+<rect x="390.0" y="394" width="97.6" height="24" fill="#2f6f4e"/>
+<rect x="487.6" y="394" width="512.4" height="24" fill="#d89b2b"/>
+<rect x="1000.0" y="394" width="0.0" height="24" fill="#b33f3f"/>
+<text x="992.0" y="411" text-anchor="end" class="value" style="fill:white">100.0</text>
+<text x="28.0" y="455.0">OmniClaw Redis, 10 workers</text>
+<rect x="390.0" y="438" width="61.0" height="24" fill="#2f6f4e"/>
+<rect x="451.0" y="438" width="0.0" height="24" fill="#d89b2b"/>
+<rect x="451.0" y="438" width="0.0" height="24" fill="#b33f3f"/>
+<text x="459.0" y="455" text-anchor="start" class="value">10.0</text>
+<text x="28.0" y="499.0">OmniClaw Redis, 20 workers</text>
+<rect x="390.0" y="482" width="97.6" height="24" fill="#2f6f4e"/>
+<rect x="487.6" y="482" width="24.4" height="24" fill="#d89b2b"/>
+<rect x="512.0" y="482" width="0.0" height="24" fill="#b33f3f"/>
+<text x="520.0" y="499" text-anchor="start" class="value">20.0</text>
+<text x="28.0" y="543.0">OmniClaw Redis, 50 workers</text>
+<rect x="390.0" y="526" width="97.6" height="24" fill="#2f6f4e"/>
+<rect x="487.6" y="526" width="207.4" height="24" fill="#d89b2b"/>
+<rect x="695.0" y="526" width="0.0" height="24" fill="#b33f3f"/>
+<text x="703.0" y="543" text-anchor="start" class="value">50.0</text>
+<text x="28.0" y="587.0">OmniClaw Redis, 100 workers</text>
+<rect x="390.0" y="570" width="97.6" height="24" fill="#2f6f4e"/>
+<rect x="487.6" y="570" width="512.4" height="24" fill="#d89b2b"/>
+<rect x="1000.0" y="570" width="0.0" height="24" fill="#b33f3f"/>
+<text x="992.0" y="587" text-anchor="end" class="value" style="fill:white">100.0</text>
+<text x="28" y="678" class="small">Total label shows mean outcomes per condition and worker count.</text>
+</svg>

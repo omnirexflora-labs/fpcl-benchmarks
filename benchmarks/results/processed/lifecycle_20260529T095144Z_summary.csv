@@ -1,0 +1,2 @@
+total_pairs,accepted_transitions,rejected_transitions,terminal_to_executable_accepted,terminal_to_nonself_accepted,cancel_after_success_accepted,failure_after_success_accepted,processing_after_success_accepted,success_after_cancel_accepted,success_after_failure_accepted
+49,20,29,0,0,False,False,False,False,False

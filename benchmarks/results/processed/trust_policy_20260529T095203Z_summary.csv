@@ -1,0 +1,11 @@
+case_id,policy_id,amount_usd,recipient_address,identity_present,organization,attestations,wts,sample_size,reputation_flags,new_agent,expected_verdict,expected_reason,actual_verdict,actual_reason,matched_expectation
+above_threshold_counterparty,research_matrix,100,0xGoodRecipient,True,credible-vendor,[],86,12,[],False,APPROVED,,APPROVED,,True
+missing_identity,research_matrix,100,0xUnknownRecipient,False,,[],,0,[],True,BLOCKED,NO_IDENTITY,BLOCKED,NO_IDENTITY,True
+blocklisted_recipient,research_matrix,100,0xBlockedRecipient,True,credible-vendor,[],90,12,[],False,BLOCKED,ADDRESS_BLOCKLISTED,BLOCKED,ADDRESS_BLOCKLISTED,True
+fraud_tag,research_matrix,100,0xGoodRecipient,True,credible-vendor,[],90,12,['fraud'],False,BLOCKED,FRAUD_TAG,BLOCKED,FRAUD_TAG,True
+new_agent,research_matrix,100,0xNewRecipient,True,new-vendor,[],80,1,[],True,HELD,NEW_AGENT,HELD,NEW_AGENT,True
+insufficient_feedback,research_matrix,100,0xThinHistoryRecipient,True,thin-history-vendor,[],90,2,[],False,HELD,INSUFFICIENT_FEEDBACK,HELD,INSUFFICIENT_FEEDBACK,True
+low_wts,research_matrix,100,0xLowScoreRecipient,True,low-score-vendor,[],35,8,[],False,BLOCKED,LOW_WTS,BLOCKED,LOW_WTS,True
+high_value_requires_stronger_wts,research_matrix,1000,0xHighValueRecipient,True,mid-score-vendor,[],70,8,[],False,HELD,HIGH_VALUE_WTS_FAIL,HELD,HIGH_VALUE_WTS_FAIL,True
+missing_attestation,research_attestation_required,100,0xPartialAttestationRecipient,True,partial-attestation-vendor,['kyb'],90,8,[],False,HELD,MISSING_ATTESTATIONS:soc2,HELD,MISSING_ATTESTATIONS:soc2,True
+org_whitelist_priority,research_whitelist_priority,100,0xWhitelistedRecipient,True,trusted-corp,[],10,1,[],False,APPROVED,,APPROVED,,True

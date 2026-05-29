@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="726" height="626" viewBox="0 0 726 626" role="img">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;font-size:12px;fill:#222}.title{font-size:17px;font-weight:700}.subtitle{font-size:11px;fill:#555}.small{font-size:10px;fill:#555}.axis{stroke:#333;stroke-width:1}.grid{stroke:#e5e7eb;stroke-width:1}.value{font-size:11px;font-weight:700}</style>
+<text x="28" y="32" class="title">Trust-Policy Case Matrix</text>
+<text x="28" y="51" class="subtitle">Colored cell = actual local buyer-side policy verdict.</text>
+<text x="436.0" y="63" text-anchor="middle" class="small">APPROVED</text>
+<text x="528.0" y="63" text-anchor="middle" class="small">HELD</text>
+<text x="620.0" y="63" text-anchor="middle" class="small">BLOCKED</text>
+<text x="28.0" y="102.0">Known counterparty above threshold</text>
+<rect x="390" y="84" width="87" height="42" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="434.0" y="109" text-anchor="middle" fill="white" class="value">yes</text>
+<rect x="482" y="84" width="87" height="42" fill="#e6e6e6" stroke="#ffffff" stroke-width="2"/>
+<rect x="574" y="84" width="87" height="42" fill="#e6e6e6" stroke="#ffffff" stroke-width="2"/>
+<text x="28.0" y="150.0">Missing identity</text>
+<rect x="390" y="132" width="87" height="42" fill="#e6e6e6" stroke="#ffffff" stroke-width="2"/>
+<rect x="482" y="132" width="87" height="42" fill="#e6e6e6" stroke="#ffffff" stroke-width="2"/>
+<rect x="574" y="132" width="87" height="42" fill="#b03a2e" stroke="#ffffff" stroke-width="2"/>
+<text x="618.0" y="157" text-anchor="middle" fill="white" class="value">yes</text>
+<text x="28.0" y="198.0">Blocklisted recipient</text>
+<rect x="390" y="180" width="87" height="42" fill="#e6e6e6" stroke="#ffffff" stroke-width="2"/>
+<rect x="482" y="180" width="87" height="42" fill="#e6e6e6" stroke="#ffffff" stroke-width="2"/>
+<rect x="574" y="180" width="87" height="42" fill="#b03a2e" stroke="#ffffff" stroke-width="2"/>
+<text x="618.0" y="205" text-anchor="middle" fill="white" class="value">yes</text>
+<text x="28.0" y="246.0">Fraud risk tag</text>
+<rect x="390" y="228" width="87" height="42" fill="#e6e6e6" stroke="#ffffff" stroke-width="2"/>
+<rect x="482" y="228" width="87" height="42" fill="#e6e6e6" stroke="#ffffff" stroke-width="2"/>
+<rect x="574" y="228" width="87" height="42" fill="#b03a2e" stroke="#ffffff" stroke-width="2"/>
+<text x="618.0" y="253" text-anchor="middle" fill="white" class="value">yes</text>
+<text x="28.0" y="294.0">New agent</text>
+<rect x="390" y="276" width="87" height="42" fill="#e6e6e6" stroke="#ffffff" stroke-width="2"/>
+<rect x="482" y="276" width="87" height="42" fill="#c7821f" stroke="#ffffff" stroke-width="2"/>
+<text x="526.0" y="301" text-anchor="middle" fill="white" class="value">yes</text>
+<rect x="574" y="276" width="87" height="42" fill="#e6e6e6" stroke="#ffffff" stroke-width="2"/>
+<text x="28.0" y="342.0">Insufficient feedback</text>
+<rect x="390" y="324" width="87" height="42" fill="#e6e6e6" stroke="#ffffff" stroke-width="2"/>
+<rect x="482" y="324" width="87" height="42" fill="#c7821f" stroke="#ffffff" stroke-width="2"/>
+<text x="526.0" y="349" text-anchor="middle" fill="white" class="value">yes</text>
+<rect x="574" y="324" width="87" height="42" fill="#e6e6e6" stroke="#ffffff" stroke-width="2"/>
+<text x="28.0" y="390.0">Low trust score</text>
+<rect x="390" y="372" width="87" height="42" fill="#e6e6e6" stroke="#ffffff" stroke-width="2"/>
+<rect x="482" y="372" width="87" height="42" fill="#e6e6e6" stroke="#ffffff" stroke-width="2"/>
+<rect x="574" y="372" width="87" height="42" fill="#b03a2e" stroke="#ffffff" stroke-width="2"/>
+<text x="618.0" y="397" text-anchor="middle" fill="white" class="value">yes</text>
+<text x="28.0" y="438.0">High value requires stronger trust</text>
+<rect x="390" y="420" width="87" height="42" fill="#e6e6e6" stroke="#ffffff" stroke-width="2"/>
+<rect x="482" y="420" width="87" height="42" fill="#c7821f" stroke="#ffffff" stroke-width="2"/>
+<text x="526.0" y="445" text-anchor="middle" fill="white" class="value">yes</text>
+<rect x="574" y="420" width="87" height="42" fill="#e6e6e6" stroke="#ffffff" stroke-width="2"/>
+<text x="28.0" y="486.0">Missing attestation</text>
+<rect x="390" y="468" width="87" height="42" fill="#e6e6e6" stroke="#ffffff" stroke-width="2"/>
+<rect x="482" y="468" width="87" height="42" fill="#c7821f" stroke="#ffffff" stroke-width="2"/>
+<text x="526.0" y="493" text-anchor="middle" fill="white" class="value">yes</text>
+<rect x="574" y="468" width="87" height="42" fill="#e6e6e6" stroke="#ffffff" stroke-width="2"/>
+<text x="28.0" y="534.0">Organization whitelist priority</text>
+<rect x="390" y="516" width="87" height="42" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="434.0" y="541" text-anchor="middle" fill="white" class="value">yes</text>
+<rect x="482" y="516" width="87" height="42" fill="#e6e6e6" stroke="#ffffff" stroke-width="2"/>
+<rect x="574" y="516" width="87" height="42" fill="#e6e6e6" stroke="#ffffff" stroke-width="2"/>
+<text x="28" y="63" class="value">Case / Verdict</text>
+<text x="28" y="590" class="small">Colored cell = actual local buyer-side policy verdict.</text>
+<text x="28" y="606" class="small">Controlled local inputs; not external trust-registry validation.</text>
+</svg>

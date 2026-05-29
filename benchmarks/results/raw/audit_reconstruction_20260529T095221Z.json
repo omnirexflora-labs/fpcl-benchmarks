@@ -1,0 +1,158 @@
+{
+  "benchmark": "audit_reconstruction",
+  "completed_at": "2026-05-29T09:52:21.337303+00:00",
+  "config": {
+    "artifact_package": "omniclaw",
+    "artifact_requirement": "omniclaw==0.0.8",
+    "artifact_source": "PyPI",
+    "artifact_version": "0.0.8",
+    "live_settlement": false,
+    "payment_route": "transfer",
+    "run_id_kind": "uuid_for_storage_isolation_only",
+    "storage_backend": "in_memory"
+  },
+  "environment": {
+    "cpu_count": 4,
+    "machine": "x86_64",
+    "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.41",
+    "processor": "",
+    "python": "3.12.13 (main, May 19 2026, 23:48:44) [GCC 14.2.0]"
+  },
+  "events": [
+    {
+      "correlation_id": "audit-benchmark-8af10be425a84adfb26020fd51d11456",
+      "event_id": "4f7d022a-d276-4832-9e75-e843dcb092b7",
+      "event_type": "intent.authorized",
+      "has_event_hash": true,
+      "has_previous_hash": false,
+      "intent_id": "8ab4a44d-73b9-4a00-a92d-cfa52bbb9d3b",
+      "ledger_entry_id": null,
+      "payload_keys": [
+        "authorization_digest",
+        "authorization_snapshot",
+        "policy_snapshot_hash",
+        "route"
+      ]
+    },
+    {
+      "correlation_id": "audit-benchmark-8af10be425a84adfb26020fd51d11456",
+      "event_id": "b8e1dc5c-1785-4455-8256-679e653bdee8",
+      "event_type": "intent.execution_started",
+      "has_event_hash": true,
+      "has_previous_hash": true,
+      "intent_id": "8ab4a44d-73b9-4a00-a92d-cfa52bbb9d3b",
+      "ledger_entry_id": null,
+      "payload_keys": [
+        "authorization_digest"
+      ]
+    },
+    {
+      "correlation_id": "audit-benchmark-8af10be425a84adfb26020fd51d11456",
+      "event_id": "3d1e010e-e7c1-4b4e-bca7-e3d8fa50c234",
+      "event_type": "payment.requested",
+      "has_event_hash": true,
+      "has_previous_hash": true,
+      "intent_id": "8ab4a44d-73b9-4a00-a92d-cfa52bbb9d3b",
+      "ledger_entry_id": "106b6a74-078b-4ad9-a70a-2a7c79a0b4b5",
+      "payload_keys": [
+        "amount",
+        "idempotency_key",
+        "purpose",
+        "recipient",
+        "trust"
+      ]
+    },
+    {
+      "correlation_id": "audit-benchmark-8af10be425a84adfb26020fd51d11456",
+      "event_id": "c2a04f7b-7657-420c-9061-5ba4c03ac19c",
+      "event_type": "policy.reserved",
+      "has_event_hash": true,
+      "has_previous_hash": true,
+      "intent_id": "8ab4a44d-73b9-4a00-a92d-cfa52bbb9d3b",
+      "ledger_entry_id": "106b6a74-078b-4ad9-a70a-2a7c79a0b4b5",
+      "payload_keys": [
+        "guards",
+        "reservation_token_count"
+      ]
+    },
+    {
+      "correlation_id": "audit-benchmark-8af10be425a84adfb26020fd51d11456",
+      "event_id": "d2fcf823-6bfa-449b-a036-6a077ef78be5",
+      "event_type": "execution.attempted",
+      "has_event_hash": true,
+      "has_previous_hash": true,
+      "intent_id": "8ab4a44d-73b9-4a00-a92d-cfa52bbb9d3b",
+      "ledger_entry_id": "106b6a74-078b-4ad9-a70a-2a7c79a0b4b5",
+      "payload_keys": [
+        "amount",
+        "recipient",
+        "route"
+      ]
+    },
+    {
+      "correlation_id": "audit-benchmark-8af10be425a84adfb26020fd51d11456",
+      "event_id": "f1ce5d22-b674-4d85-809e-ca374fc95ec9",
+      "event_type": "payment.outcome_recorded",
+      "has_event_hash": true,
+      "has_previous_hash": true,
+      "intent_id": "8ab4a44d-73b9-4a00-a92d-cfa52bbb9d3b",
+      "ledger_entry_id": "106b6a74-078b-4ad9-a70a-2a7c79a0b4b5",
+      "payload_keys": [
+        "blockchain_tx",
+        "status",
+        "success",
+        "transaction_id"
+      ]
+    },
+    {
+      "correlation_id": "audit-benchmark-8af10be425a84adfb26020fd51d11456",
+      "event_id": "43cc245c-2917-4814-92d2-54146c706f5c",
+      "event_type": "intent.succeeded",
+      "has_event_hash": true,
+      "has_previous_hash": true,
+      "intent_id": "8ab4a44d-73b9-4a00-a92d-cfa52bbb9d3b",
+      "ledger_entry_id": null,
+      "payload_keys": [
+        "status"
+      ]
+    }
+  ],
+  "limitations": [
+    "This executes a local artifact path with mocked payment execution, not live payment.",
+    "This evaluates reconstruction from local buyer-side records, not independent audit immutability.",
+    "Local hash verification detects modified event payloads, but it is not append-only storage, external anchoring, or a signed audit log.",
+    "This does not prove recipient-side reconciliation, external payment-service correctness, or provider finality."
+  ],
+  "started_at": "2026-05-29T09:52:21.257624+00:00",
+  "summary": {
+    "all_required_events_present": true,
+    "authorization_digest_matches_intent": true,
+    "execution_started_digest_matches_intent": true,
+    "final_intent_succeeded": true,
+    "ledger_completed": true,
+    "ledger_entry_linked": true,
+    "missing_event_types": [],
+    "observed_event_types": [
+      "intent.authorized",
+      "intent.execution_started",
+      "payment.requested",
+      "policy.reserved",
+      "execution.attempted",
+      "payment.outcome_recorded",
+      "intent.succeeded"
+    ],
+    "policy_snapshot_hash_matches_intent": true,
+    "required_event_types": [
+      "intent.authorized",
+      "intent.execution_started",
+      "payment.requested",
+      "policy.reserved",
+      "execution.attempted",
+      "payment.outcome_recorded",
+      "intent.succeeded"
+    ],
+    "tamper_detected_after_payload_change": true,
+    "total_audit_events_for_intent": 7,
+    "wallet_chain_verified_before_tamper": true
+  }
+}

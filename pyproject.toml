@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fpcl-benchmarks"
+version = "0.1.0"
+description = "Reproducibility benchmarks for policy-constrained financial execution."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "omniclaw==0.0.8",
+]
+
+[tool.setuptools]
+py-modules = []

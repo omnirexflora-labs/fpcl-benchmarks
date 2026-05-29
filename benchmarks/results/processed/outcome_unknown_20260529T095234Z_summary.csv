@@ -1,0 +1,2 @@
+total_cases,matched_expectations,unknown_results_recorded,ledger_outcome_unknown_recorded,replay_blocked_count,duplicate_router_attempts_after_replay,reservations_retained_while_unknown,reservations_released_after_finalization,settled_finalizations,failed_finalizations
+2,2,2,2,2,0,2,2,1,1

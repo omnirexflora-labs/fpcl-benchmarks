@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="358" viewBox="0 0 1040 358" role="img">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;font-size:12px;fill:#222}.title{font-size:17px;font-weight:700}.subtitle{font-size:11px;fill:#555}.small{font-size:10px;fill:#555}.axis{stroke:#333;stroke-width:1}.grid{stroke:#e5e7eb;stroke-width:1}.value{font-size:11px;font-weight:700}</style>
+<text x="28" y="32" class="title">Narrow Failure-Injection Case Outcomes</text>
+<text x="28" y="51" class="subtitle">Filled cells indicate observed behavior in a local synthetic injection.</text>
+<text x="420" y="72" class="small">Conservative</text>
+<text x="520" y="72" class="small">Unresolved</text>
+<text x="650" y="72" class="small">Manual recovery</text>
+<text x="28.0" y="100.0">corrupted_ reservation_ amount</text>
+<rect x="420" y="82" width="72" height="24" fill="#2f6f4e"/>
+<rect x="520" y="82" width="72" height="24" fill="#2f6f4e"/>
+<rect x="650" y="82" width="72" height="24" fill="#2f6f4e"/>
+<text x="28.0" y="150.0">missing_ budget_ reservation_ record</text>
+<rect x="420" y="132" width="72" height="24" fill="#2f6f4e"/>
+<rect x="520" y="132" width="72" height="24" fill="#2f6f4e"/>
+<rect x="650" y="132" width="72" height="24" fill="#2f6f4e"/>
+<text x="28.0" y="200.0">outcome_ unknown_ retains_ reservation</text>
+<rect x="420" y="182" width="72" height="24" fill="#2f6f4e"/>
+<rect x="520" y="182" width="72" height="24" fill="#2f6f4e"/>
+<rect x="650" y="182" width="72" height="24" fill="#2f6f4e"/>
+<text x="28.0" y="250.0">ledger_ update_ failure_ after_ provider_</text>
+<text x="28.0" y="263.0">success</text>
+<rect x="420" y="232" width="72" height="24" fill="#2f6f4e"/>
+<rect x="520" y="232" width="72" height="24" fill="#2f6f4e"/>
+<rect x="650" y="232" width="72" height="24" fill="#2f6f4e"/>
+<text x="28" y="330" class="small">This figure does not claim crash recovery, distributed recovery, or live-rail finality.</text>
+</svg>

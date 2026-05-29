@@ -1,0 +1,2 @@
+total_cases,conservative_behavior_observed,unresolved_state_observed,requires_manual_recovery,oracle_failures,live_settlement,storage_backend,artifact_requirement,artifact_source,benchmark_schema_version,scenario_sha256
+4,4,4,4,0,False,in_memory_and_injected_memory,omniclaw==0.0.8,PyPI,failure_injection.v2,d0f81ee29b2c4d582877c38d852d8b8dbccfc48555a31252b78cbc5241a9d5e0
