@@ -1,6 +1,6 @@
 # Narrow Failure-Injection Summary
 
-Raw run: `benchmarks/results/raw/failure_injection_20260529T122657Z.json`
+Raw run: `benchmarks/results/raw/failure_injection_20260529T124200Z.json`
 
 Schema: `failure_injection.v2`
 

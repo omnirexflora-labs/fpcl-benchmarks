@@ -262,7 +262,7 @@ async def _async_main() -> None:
             "This executes a local artifact path with mocked payment execution, not live payment.",
             "This evaluates reconstruction from local buyer-side records, not independent audit immutability.",
             "Local hash verification detects modified event payloads, but it is not append-only storage, external anchoring, or a signed audit log.",
-            "This does not prove recipient-side reconciliation, external payment-service correctness, or provider finality.",
+            "This does not prove external service reconciliation, external payment-service correctness, or provider finality.",
         ],
     }
 

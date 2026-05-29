@@ -58,7 +58,7 @@
       "router_attempts_after_replay": 1
     }
   ],
-  "completed_at": "2026-05-29T12:26:30.660264+00:00",
+  "completed_at": "2026-05-29T12:41:45.148958+00:00",
   "config": {
     "artifact_package": "omniclaw",
     "artifact_requirement": "omniclaw==0.0.8",
@@ -79,9 +79,9 @@
     "This uses mocked provider ambiguity, not a live payment rail.",
     "This evaluates the local buyer-side intent path and ledger finalization hooks.",
     "This does not prove exactly-once external payment execution.",
-    "This does not prove authoritative provider reconciliation or recipient-side reconciliation."
+    "This does not prove authoritative external finality or external service reconciliation."
   ],
-  "started_at": "2026-05-29T12:26:30.527993+00:00",
+  "started_at": "2026-05-29T12:41:45.102751+00:00",
   "summary": {
     "duplicate_router_attempts_after_replay": 0,
     "failed_finalizations": 1,

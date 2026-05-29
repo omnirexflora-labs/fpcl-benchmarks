@@ -1,7 +1,7 @@
 {
   "benchmark": "idempotency_retry_binding",
-  "started_at": "2026-05-29T12:25:42.287212+00:00",
-  "completed_at": "2026-05-29T12:25:42.299625+00:00",
+  "started_at": "2026-05-29T12:41:06.679055+00:00",
+  "completed_at": "2026-05-29T12:41:06.682729+00:00",
   "environment": {
     "python": "3.12.13 (main, May 19 2026, 23:48:44) [GCC 14.2.0]",
     "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.41",
@@ -29,10 +29,10 @@
       "events": [
         {
           "attempt": 1,
-          "idempotency_key": "naive:1a4f3cca-ac30-4bb2-9a87-ec524572bf07",
+          "idempotency_key": "naive:3adc9ec4-16b4-4aef-8c40-aecfc34aad54",
           "provider_submission_id": "submission-1",
           "outcome": "timeout_after_submission",
-          "latency_ms": 0.3072780091315508,
+          "latency_ms": 0.06398098776116967,
           "input_variant": {
             "namespace": "transfer",
             "wallet_id": "wallet-1",
@@ -44,10 +44,10 @@
         },
         {
           "attempt": 2,
-          "idempotency_key": "naive:cdcd5877-52b6-495e-8afd-8ea0ffac993c",
+          "idempotency_key": "naive:b84eaf00-8100-488b-a380-5f49fa708a71",
           "provider_submission_id": "submission-2",
           "outcome": "submitted",
-          "latency_ms": 0.0662039965391159,
+          "latency_ms": 0.04498200723901391,
           "input_variant": {
             "namespace": "transfer",
             "wallet_id": "wallet-1",
@@ -59,10 +59,10 @@
         },
         {
           "attempt": 3,
-          "idempotency_key": "naive:339a03af-1129-44a6-9597-e0e70c160d23",
+          "idempotency_key": "naive:cdf38b66-0f21-4758-afc1-561c7531135c",
           "provider_submission_id": "submission-3",
           "outcome": "submitted",
-          "latency_ms": 0.03408000338822603,
+          "latency_ms": 0.05168799543753266,
           "input_variant": {
             "namespace": "transfer",
             "wallet_id": "wallet-1",
@@ -74,10 +74,10 @@
         },
         {
           "attempt": 4,
-          "idempotency_key": "naive:67f2f1f3-32fa-49aa-b272-1e7082fbdcdc",
+          "idempotency_key": "naive:379756fb-ca18-4615-9583-8862c05f77f0",
           "provider_submission_id": "submission-4",
           "outcome": "submitted",
-          "latency_ms": 0.03324198769405484,
+          "latency_ms": 0.03604200901463628,
           "input_variant": {
             "namespace": "transfer",
             "wallet_id": "wallet-1",
@@ -89,10 +89,10 @@
         },
         {
           "attempt": 5,
-          "idempotency_key": "naive:bde9de16-8c93-44b8-9816-1bbfca82a531",
+          "idempotency_key": "naive:88a9786e-b12f-4110-b8b3-b7fd5a09e284",
           "provider_submission_id": "submission-5",
           "outcome": "submitted",
-          "latency_ms": 0.0337999954354018,
+          "latency_ms": 0.03715898492373526,
           "input_variant": {
             "namespace": "transfer",
             "wallet_id": "wallet-1",
@@ -123,7 +123,7 @@
           "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
           "provider_submission_id": "submission-1",
           "outcome": "timeout_after_submission",
-          "latency_ms": 0.20475900964811444,
+          "latency_ms": 0.7571530004497617,
           "input_variant": {
             "namespace": "transfer",
             "wallet_id": "wallet-1",
@@ -138,7 +138,7 @@
           "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
           "provider_submission_id": "submission-1",
           "outcome": "deduplicated_replay",
-          "latency_ms": 0.0,
+          "latency_ms": 0.05895199137739837,
           "input_variant": {
             "namespace": "transfer",
             "wallet_id": "wallet-1",
@@ -153,7 +153,7 @@
           "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
           "provider_submission_id": "submission-1",
           "outcome": "deduplicated_replay",
-          "latency_ms": 0.1405100047122687,
+          "latency_ms": 0.0474969856441021,
           "input_variant": {
             "namespace": "transfer",
             "wallet_id": "wallet-1",
@@ -168,7 +168,7 @@
           "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
           "provider_submission_id": "submission-1",
           "outcome": "deduplicated_replay",
-          "latency_ms": 0.01983300899155438,
+          "latency_ms": 0.04470301792025566,
           "input_variant": {
             "namespace": "transfer",
             "wallet_id": "wallet-1",
@@ -183,7 +183,7 @@
           "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
           "provider_submission_id": "submission-1",
           "outcome": "deduplicated_replay",
-          "latency_ms": 0.05112000508233905,
+          "latency_ms": 0.0,
           "input_variant": {
             "namespace": "transfer",
             "wallet_id": "wallet-1",
@@ -213,7 +213,7 @@
           "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
           "provider_submission_id": "submission-1",
           "outcome": "timeout_after_submission",
-          "latency_ms": 0.04581300891004503,
+          "latency_ms": 0.0,
           "input_variant": {
             "namespace": "transfer",
             "wallet_id": "wallet-1",
@@ -228,7 +228,7 @@
           "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
           "provider_submission_id": "submission-1",
           "outcome": "deduplicated_replay",
-          "latency_ms": 0.04162199911661446,
+          "latency_ms": 0.0,
           "input_variant": {
             "namespace": "transfer",
             "wallet_id": "wallet-1",
@@ -243,7 +243,7 @@
           "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
           "provider_submission_id": "submission-1",
           "outcome": "deduplicated_replay",
-          "latency_ms": 0.014246004866436124,
+          "latency_ms": 0.0,
           "input_variant": {
             "namespace": "transfer",
             "wallet_id": "wallet-1",
@@ -258,7 +258,7 @@
           "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
           "provider_submission_id": "submission-1",
           "outcome": "deduplicated_replay",
-          "latency_ms": 0.04720900324173272,
+          "latency_ms": 0.0,
           "input_variant": {
             "namespace": "transfer",
             "wallet_id": "wallet-1",
@@ -273,7 +273,7 @@
           "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
           "provider_submission_id": "submission-1",
           "outcome": "deduplicated_replay",
-          "latency_ms": 0.043298001401126385,
+          "latency_ms": 0.0,
           "input_variant": {
             "namespace": "transfer",
             "wallet_id": "wallet-1",
@@ -303,7 +303,7 @@
           "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
           "provider_submission_id": "submission-1",
           "outcome": "timeout_after_submission",
-          "latency_ms": 0.044136017095297575,
+          "latency_ms": 0.0,
           "input_variant": {
             "namespace": "transfer",
             "wallet_id": "wallet-1",
@@ -318,7 +318,7 @@
           "idempotency_key": "omniclaw:transfer:f9dad1a3bd661f97fead2b1a6f7d8f507f9f306228f0dee7345664afa67e55d9",
           "provider_submission_id": "submission-2",
           "outcome": "submitted",
-          "latency_ms": 0.043019012082368135,
+          "latency_ms": 0.7135680061765015,
           "input_variant": {
             "namespace": "transfer",
             "wallet_id": "wallet-1",
@@ -333,7 +333,7 @@
           "idempotency_key": "omniclaw:transfer:4eff1e5cacb72c05bb8510aa057818ea75f9cb325fd163a5132b200f387d9e5b",
           "provider_submission_id": "submission-3",
           "outcome": "submitted",
-          "latency_ms": 0.040785002056509256,
+          "latency_ms": 0.07962700328789651,
           "input_variant": {
             "namespace": "transfer",
             "wallet_id": "wallet-1",
@@ -348,7 +348,7 @@
           "idempotency_key": "omniclaw:transfer:7e9c8f0642a5a76d326a39f91ccb811dcbcbefe05e53e2422275653978804149",
           "provider_submission_id": "submission-4",
           "outcome": "submitted",
-          "latency_ms": 0.05195802077651024,
+          "latency_ms": 0.09583099745213985,
           "input_variant": {
             "namespace": "transfer",
             "wallet_id": "wallet-1",
@@ -363,7 +363,7 @@
           "idempotency_key": "omniclaw:transfer:7c2c8a7663228422ad153664bd7a985d49c0637eb29ad5fbd59c0613b4428d8a",
           "provider_submission_id": "submission-5",
           "outcome": "submitted",
-          "latency_ms": 0.23325200891122222,
+          "latency_ms": 0.0477760040666908,
           "input_variant": {
             "namespace": "transfer",
             "wallet_id": "wallet-1",
@@ -393,7 +393,7 @@
           "idempotency_key": "omniclaw:x402:68e98d51c2d80c13b6193637408214acb4f8359047b4fe647a0f5c21c9cfa116",
           "provider_submission_id": "submission-1",
           "outcome": "timeout_after_submission",
-          "latency_ms": 0.08296500891447067,
+          "latency_ms": 0.09275801130570471,
           "input_variant": {
             "namespace": "x402",
             "wallet_id": "wallet-1",
@@ -412,7 +412,7 @@
           "idempotency_key": "omniclaw:x402:68e98d51c2d80c13b6193637408214acb4f8359047b4fe647a0f5c21c9cfa116",
           "provider_submission_id": "submission-1",
           "outcome": "deduplicated_replay",
-          "latency_ms": 0.055590004194527864,
+          "latency_ms": 0.060906982980668545,
           "input_variant": {
             "namespace": "x402",
             "wallet_id": "wallet-1",
@@ -431,7 +431,7 @@
           "idempotency_key": "omniclaw:x402:68e98d51c2d80c13b6193637408214acb4f8359047b4fe647a0f5c21c9cfa116",
           "provider_submission_id": "submission-1",
           "outcome": "deduplicated_replay",
-          "latency_ms": 6.361495004966855,
+          "latency_ms": 0.05448100273497403,
           "input_variant": {
             "namespace": "x402",
             "wallet_id": "wallet-1",
@@ -450,7 +450,7 @@
           "idempotency_key": "omniclaw:x402:68e98d51c2d80c13b6193637408214acb4f8359047b4fe647a0f5c21c9cfa116",
           "provider_submission_id": "submission-1",
           "outcome": "deduplicated_replay",
-          "latency_ms": 0.049722992116585374,
+          "latency_ms": 0.2841420064214617,
           "input_variant": {
             "namespace": "x402",
             "wallet_id": "wallet-1",
@@ -469,7 +469,7 @@
           "idempotency_key": "omniclaw:x402:68e98d51c2d80c13b6193637408214acb4f8359047b4fe647a0f5c21c9cfa116",
           "provider_submission_id": "submission-1",
           "outcome": "deduplicated_replay",
-          "latency_ms": 0.3042059834115207,
+          "latency_ms": 0.06370199844241142,
           "input_variant": {
             "namespace": "x402",
             "wallet_id": "wallet-1",

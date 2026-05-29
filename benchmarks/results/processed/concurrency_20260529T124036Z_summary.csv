@@ -1,0 +1,13 @@
+condition,condition_label,workers,trials,successes_mean,rejections_mean,exceptions_mean,authorized_total_mean,overspend_amount_mean,overspend_rate_mean,under_authorized_count_mean,p95_latency_ms_mean,p95_latency_ms_stdev,stored_total_all_match,stored_reserved_all_zero
+synthetic_race_prone_negative_control,Synthetic check-only,10,5,10.0,0.0,0.0,60.0,0.0,0.0,0.0,20.299179397989064,4.922930105025274,n/a,n/a
+synthetic_race_prone_negative_control,Synthetic check-only,20,5,20.0,0.0,0.0,120.0,20.0,0.2,0.0,20.982223202008754,4.916891079684992,n/a,n/a
+synthetic_race_prone_negative_control,Synthetic check-only,50,5,50.0,0.0,0.0,300.0,200.0,2.0,0.0,39.59109620191157,35.71421989939394,n/a,n/a
+synthetic_race_prone_negative_control,Synthetic check-only,100,5,100.0,0.0,0.0,600.0,500.0,5.0,0.0,42.84340979647823,11.21342696664553,n/a,n/a
+omniclaw_budgetguard_memory_reservation,OmniClaw memory,10,5,10.0,0.0,0.0,60.0,0.0,0.0,0.0,9.392207604832947,5.676292715665706,yes,yes
+omniclaw_budgetguard_memory_reservation,OmniClaw memory,20,5,16.0,4.0,0.0,96.0,0.0,0.0,0.0,13.368036196334288,5.638889986948708,yes,yes
+omniclaw_budgetguard_memory_reservation,OmniClaw memory,50,5,16.0,34.0,0.0,96.0,0.0,0.0,0.0,43.136406590929255,41.47725646361939,yes,yes
+omniclaw_budgetguard_memory_reservation,OmniClaw memory,100,5,16.0,84.0,0.0,96.0,0.0,0.0,0.0,65.90830679633655,28.370368051513516,yes,yes
+omniclaw_budgetguard_redis_reservation,OmniClaw Redis,10,5,10.0,0.0,0.0,60.0,0.0,0.0,0.0,353.1061326037161,57.074412586849036,yes,yes
+omniclaw_budgetguard_redis_reservation,OmniClaw Redis,20,5,16.0,4.0,0.0,96.0,0.0,0.0,0.0,562.1376966009848,228.74903554458078,yes,yes
+omniclaw_budgetguard_redis_reservation,OmniClaw Redis,50,5,16.0,34.0,0.0,96.0,0.0,0.0,0.0,571.4404352009296,170.3467119978716,yes,yes
+omniclaw_budgetguard_redis_reservation,OmniClaw Redis,100,5,16.0,84.0,0.0,96.0,0.0,0.0,0.0,1050.9933537978213,361.20895746444444,yes,yes

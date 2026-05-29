@@ -1,6 +1,6 @@
 # Trust-Policy Decision Matrix
 
-Raw run: `benchmarks/results/raw/trust_policy_20260529T122607Z.json`
+Raw run: `benchmarks/results/raw/trust_policy_20260529T124127Z.json`
 
 Artifact: `omniclaw==0.0.8` (PyPI)
 

@@ -281,7 +281,7 @@ async def _async_main() -> None:
             "This uses mocked provider ambiguity, not a live payment rail.",
             "This evaluates the local buyer-side intent path and ledger finalization hooks.",
             "This does not prove exactly-once external payment execution.",
-            "This does not prove authoritative provider reconciliation or recipient-side reconciliation.",
+            "This does not prove authoritative external finality or external service reconciliation.",
         ],
     }
 

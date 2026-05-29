@@ -1,6 +1,6 @@
 # Outcome-Unknown Replay Blocking Summary
 
-Raw run: `benchmarks/results/raw/outcome_unknown_20260529T122630Z.json`
+Raw run: `benchmarks/results/raw/outcome_unknown_20260529T124145Z.json`
 
 Artifact: `omniclaw==0.0.8` (PyPI)
 
@@ -31,4 +31,4 @@ Interpretation limits:
 - This uses mocked provider ambiguity, not a live payment rail.
 - This evaluates the local buyer-side intent path and ledger finalization hooks.
 - This does not prove exactly-once external payment execution.
-- This does not prove authoritative provider reconciliation or recipient-side reconciliation.
+- This does not prove authoritative external finality or external service reconciliation.

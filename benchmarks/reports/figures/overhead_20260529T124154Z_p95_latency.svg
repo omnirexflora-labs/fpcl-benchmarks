@@ -5,34 +5,34 @@
 <text x="28" y="51" class="subtitle">Local microbenchmark; excludes network, provider, paid API endpoint, and payment-rail finalization latency.</text>
 <line x1="360" y1="68" x2="920" y2="68" class="axis"/>
 <text x="28.0" y="93.0">Async no-op baseline</text>
-<rect x="360" y="76" width="18.8" height="24" fill="#2f6f4e"/>
-<text x="386.8" y="94" text-anchor="start" class="value">0.3017 ms</text>
+<rect x="360" y="76" width="11.0" height="24" fill="#2f6f4e"/>
+<text x="379.0" y="94" text-anchor="start" class="value">0.0657 ms</text>
 <text x="28.0" y="141.0">Idempotency key derivation</text>
-<rect x="360" y="124" width="42.4" height="24" fill="#2f6f4e"/>
-<text x="410.4" y="142" text-anchor="start" class="value">0.6790 ms</text>
+<rect x="360" y="124" width="50.5" height="24" fill="#2f6f4e"/>
+<text x="418.5" y="142" text-anchor="start" class="value">0.3029 ms</text>
 <text x="28.0" y="189.0">Authorization binding check</text>
-<rect x="360" y="172" width="93.2" height="24" fill="#2f6f4e"/>
-<text x="461.2" y="190" text-anchor="start" class="value">1.4924 ms</text>
+<rect x="360" y="172" width="149.4" height="24" fill="#2f6f4e"/>
+<text x="517.4" y="190" text-anchor="start" class="value">0.8957 ms</text>
 <text x="28.0" y="237.0">Budget check (memory)</text>
-<rect x="360" y="220" width="25.6" height="24" fill="#2f6f4e"/>
-<text x="393.6" y="238" text-anchor="start" class="value">0.4100 ms</text>
+<rect x="360" y="220" width="50.0" height="24" fill="#2f6f4e"/>
+<text x="418.0" y="238" text-anchor="start" class="value">0.2996 ms</text>
 <text x="28.0" y="285.0">Budget reserve+commit (memory)</text>
-<rect x="360" y="268" width="200.9" height="24" fill="#2f6f4e"/>
-<text x="568.9" y="286" text-anchor="start" class="value">3.2170 ms</text>
+<rect x="360" y="268" width="271.3" height="24" fill="#2f6f4e"/>
+<text x="639.3" y="286" text-anchor="start" class="value">1.6267 ms</text>
 <text x="28.0" y="333.0">Trust policy evaluation</text>
-<rect x="360" y="316" width="29.4" height="24" fill="#2f6f4e"/>
-<text x="397.4" y="334" text-anchor="start" class="value">0.4703 ms</text>
+<rect x="360" y="316" width="45.0" height="24" fill="#2f6f4e"/>
+<text x="413.0" y="334" text-anchor="start" class="value">0.2700 ms</text>
 <text x="28.0" y="381.0">Direct transfer route detection</text>
-<rect x="360" y="364" width="27.3" height="24" fill="#2f6f4e"/>
-<text x="395.3" y="382" text-anchor="start" class="value">0.4368 ms</text>
+<rect x="360" y="364" width="43.1" height="24" fill="#2f6f4e"/>
+<text x="411.1" y="382" text-anchor="start" class="value">0.2582 ms</text>
 <text x="28.0" y="429.0">x402 exact route detection</text>
-<rect x="360" y="412" width="27.4" height="24" fill="#2f6f4e"/>
-<text x="395.4" y="430" text-anchor="start" class="value">0.4387 ms</text>
+<rect x="360" y="412" width="51.6" height="24" fill="#2f6f4e"/>
+<text x="419.6" y="430" text-anchor="start" class="value">0.3092 ms</text>
 <text x="28.0" y="477.0">x402 Gateway route detection</text>
-<rect x="360" y="460" width="23.1" height="24" fill="#2f6f4e"/>
-<text x="391.1" y="478" text-anchor="start" class="value">0.3696 ms</text>
+<rect x="360" y="460" width="40.6" height="24" fill="#2f6f4e"/>
+<text x="408.6" y="478" text-anchor="start" class="value">0.2435 ms</text>
 <text x="28.0" y="525.0">Combined local controls</text>
 <rect x="360" y="508" width="560.0" height="24" fill="#2f6f4e"/>
-<text x="912.0" y="526" text-anchor="end" class="value" style="fill:white">8.9686 ms</text>
+<text x="912.0" y="526" text-anchor="end" class="value" style="fill:white">3.3582 ms</text>
 <text x="28" y="598" class="small">Values are descriptive for this machine and run.</text>
 </svg>

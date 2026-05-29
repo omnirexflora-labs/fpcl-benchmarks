@@ -1,0 +1,11 @@
+condition,iterations,mean_ms,median_ms,p95_ms,p99_ms,min_ms,max_ms,local_microbenchmark_ops_per_second,description
+baseline_async_noop,500,0.053211461999999994,0.020675,0.06573949999999815,0.3890581299999915,0.0,3.189167,18792.943520326506,Async no-op baseline for measurement overhead.
+idempotency_derivation,500,0.166453554,0.048054,0.30286595,4.276875099999992,0.021233,8.581555,6007.681878633844,Deterministic idempotency-key derivation.
+authorization_binding_verify,500,0.2215006,0.0646775,0.8956907499999995,3.7802819199999997,0.0,6.401243,4514.660456901697,HMAC authorization binding and verification.
+budget_check_memory,500,0.14943014999999998,0.052803,0.29963964999999987,3.0362101899999985,0.022351,6.412419,6692.089916258534,BudgetGuard local check using in-memory storage.
+budget_reserve_commit_memory,500,0.40262442600000004,0.157852,1.6266979499999938,4.251128089999998,0.0,7.556216,2483.704254942545,Budget reservation and commit using GuardChain and in-memory storage.
+trust_policy_evaluation,500,0.10317862800000001,0.032968,0.2699958999999991,2.2072073499999987,0.0,3.643722,9691.929611624608,Local PolicyEngine trust verdict evaluation.
+route_detect_transfer,500,0.076168364,0.034644,0.25820624999999975,0.9640196599999995,0.0,5.913715,13128.810276140366,Local route detection for direct transfer address.
+route_detect_x402_exact,500,0.123837406,0.037716,0.30919394999999955,2.323575629999999,0.0,5.718426,8075.104544744744,Local route detection for x402 exact URL path.
+route_detect_x402_gateway,500,0.085170136,0.026542,0.24351064999999986,1.3827406099999995,0.0,8.596637,11741.20468705134,Local route detection for x402 Gateway/nanopayment URL path.
+combined_local_controls,500,0.919662954,0.495627,3.358150699999985,5.925689409999995,0.0,11.168364,1087.3548789266551,"Idempotency, authorization, trust, reservation, route detection, and commit."

@@ -196,7 +196,7 @@
       "wts": 10
     }
   ],
-  "completed_at": "2026-05-29T12:26:07.258124+00:00",
+  "completed_at": "2026-05-29T12:41:27.422021+00:00",
   "config": {
     "artifact_package": "omniclaw",
     "artifact_requirement": "omniclaw==0.0.8",
@@ -216,7 +216,7 @@
     "It does not prove sanctions screening, regulatory compliance, or universal counterparty risk scoring.",
     "It does not show live payment; it shows whether trust policy can alter the artifact's automatic decision path before execution."
   ],
-  "started_at": "2026-05-29T12:26:07.251203+00:00",
+  "started_at": "2026-05-29T12:41:27.420969+00:00",
   "summary": {
     "approved_count": 2,
     "blocked_count": 4,

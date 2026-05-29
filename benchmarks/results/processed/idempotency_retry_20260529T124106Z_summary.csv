@@ -1,0 +1,6 @@
+condition,condition_label,attempts,unique_idempotency_keys,provider_submissions,deduplicated_attempts,timeout_after_submission_count,duplicate_submission_count,false_collapse_count,mean_latency_ms
+naive_uuid_per_attempt_retry,Synthetic UUID retry,5,5,5,0,1,4,0,0.04677039687521756
+deterministic_same_request_retry,Deterministic same request,5,1,1,4,1,0,0,0.18166099907830358
+deterministic_numeric_normalization_retry,Numeric normalization,5,1,1,4,1,0,0,0.0
+deterministic_semantic_change_separation,Semantic separation,5,5,5,0,1,0,0,0.18736040219664574
+deterministic_x402_body_normalization_retry,x402 body normalization,5,1,1,4,1,0,0,0.11119800037704408

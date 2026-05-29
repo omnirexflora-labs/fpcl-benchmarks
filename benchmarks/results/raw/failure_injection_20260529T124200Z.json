@@ -35,8 +35,8 @@
       "case_id": "outcome_unknown_retains_reservation",
       "conservative_behavior_observed": true,
       "evidence": {
-        "idempotency_key": "failure-unknown-f83331fa609542a293d62f5e749d3d8d",
-        "intent_id": "3ab364ba-8df1-4a39-a61e-1c9f77cea030",
+        "idempotency_key": "failure-unknown-f1f2db7a45624658af463884b89ac34d",
+        "intent_id": "f293fdc1-f1a5-401f-b814-a5562fc828d4",
         "intent_status": "requires_settlement_check",
         "pending_ledger_status": "outcome_unknown",
         "pending_settlement_count": 1,
@@ -44,8 +44,8 @@
         "reserved_total": "10.00",
         "result_status": "outcome_unknown",
         "router_attempts": 1,
-        "run_id": "f83331fa609542a293d62f5e749d3d8d",
-        "wallet_id": "wallet-unknown-failure-f83331fa609542a293d62f5e749d3d8d"
+        "run_id": "f1f2db7a45624658af463884b89ac34d",
+        "wallet_id": "wallet-unknown-failure-f1f2db7a45624658af463884b89ac34d"
       },
       "expected_conservative_behavior": "intent moves to settlement check, reservation remains, immediate replay is blocked",
       "injected_failure": "provider result is ambiguous after possible submission",
@@ -59,13 +59,13 @@
       "conservative_behavior_observed": true,
       "evidence": {
         "error": "injected ledger update failure",
-        "idempotency_key": "failure-ledger-33626766fe654dbc875affae65aab994",
+        "idempotency_key": "failure-ledger-b042a4f3744f48cc9ff8b2a096904062",
         "ledger_row_count": 1,
         "ledger_statuses_after_failure": [
           "pending"
         ],
         "raised": true,
-        "run_id": "33626766fe654dbc875affae65aab994",
+        "run_id": "b042a4f3744f48cc9ff8b2a096904062",
         "wallet_id": "wallet-ledger-update-failure"
       },
       "expected_conservative_behavior": "client does not return a successful payment result when local ledger update fails",
@@ -76,7 +76,7 @@
       "unresolved_state_observed": true
     }
   ],
-  "completed_at": "2026-05-29T12:26:57.582426+00:00",
+  "completed_at": "2026-05-29T12:42:00.046054+00:00",
   "config": {
     "artifact_package": "omniclaw",
     "artifact_requirement": "omniclaw==0.0.8",
@@ -118,7 +118,7 @@
     "Unresolved states are reported as manual-recovery limitations, not hidden successes.",
     "Provider success is mocked; no external payment rail is used."
   ],
-  "started_at": "2026-05-29T12:26:57.541668+00:00",
+  "started_at": "2026-05-29T12:42:00.028835+00:00",
   "summary": {
     "conservative_behavior_observed": 4,
     "oracle_failures": 0,

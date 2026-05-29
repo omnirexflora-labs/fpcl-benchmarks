@@ -1,6 +1,6 @@
 {
   "benchmark": "audit_reconstruction",
-  "completed_at": "2026-05-29T12:26:18.986728+00:00",
+  "completed_at": "2026-05-29T12:41:38.604239+00:00",
   "config": {
     "artifact_package": "omniclaw",
     "artifact_requirement": "omniclaw==0.0.8",
@@ -20,12 +20,12 @@
   },
   "events": [
     {
-      "correlation_id": "audit-benchmark-36cd3c60b345483ba3c6253eefd8334a",
-      "event_id": "52b47d33-de95-4a01-b0df-62fce634111a",
+      "correlation_id": "audit-benchmark-98f88fd0fbf8421fa54a0a0cf4648d47",
+      "event_id": "875f8926-4e0a-4b30-9159-064c2c34f93b",
       "event_type": "intent.authorized",
       "has_event_hash": true,
       "has_previous_hash": false,
-      "intent_id": "6cc7a545-7d1e-4cb7-b56f-efe863a4245f",
+      "intent_id": "ab60311c-a6ca-47cd-b7e1-aa70e9a83da4",
       "ledger_entry_id": null,
       "payload_keys": [
         "authorization_digest",
@@ -35,25 +35,25 @@
       ]
     },
     {
-      "correlation_id": "audit-benchmark-36cd3c60b345483ba3c6253eefd8334a",
-      "event_id": "c50c4f94-a37f-4fc9-a42a-39f265e22ecd",
+      "correlation_id": "audit-benchmark-98f88fd0fbf8421fa54a0a0cf4648d47",
+      "event_id": "892fc6b7-34e2-45a8-86df-9ca6ddfe5aa2",
       "event_type": "intent.execution_started",
       "has_event_hash": true,
       "has_previous_hash": true,
-      "intent_id": "6cc7a545-7d1e-4cb7-b56f-efe863a4245f",
+      "intent_id": "ab60311c-a6ca-47cd-b7e1-aa70e9a83da4",
       "ledger_entry_id": null,
       "payload_keys": [
         "authorization_digest"
       ]
     },
     {
-      "correlation_id": "audit-benchmark-36cd3c60b345483ba3c6253eefd8334a",
-      "event_id": "707406c1-e8de-4a57-aa32-4fc16ba28d52",
+      "correlation_id": "audit-benchmark-98f88fd0fbf8421fa54a0a0cf4648d47",
+      "event_id": "af2bba73-4897-4af6-9ae0-07764ece8206",
       "event_type": "payment.requested",
       "has_event_hash": true,
       "has_previous_hash": true,
-      "intent_id": "6cc7a545-7d1e-4cb7-b56f-efe863a4245f",
-      "ledger_entry_id": "1d9dabf8-3379-42db-8904-a4be05ce500a",
+      "intent_id": "ab60311c-a6ca-47cd-b7e1-aa70e9a83da4",
+      "ledger_entry_id": "2a5c5ba3-67a4-4bac-93e4-e154c863e277",
       "payload_keys": [
         "amount",
         "idempotency_key",
@@ -63,26 +63,26 @@
       ]
     },
     {
-      "correlation_id": "audit-benchmark-36cd3c60b345483ba3c6253eefd8334a",
-      "event_id": "37e6ba57-cc4c-45b9-b235-12d0f6cb158b",
+      "correlation_id": "audit-benchmark-98f88fd0fbf8421fa54a0a0cf4648d47",
+      "event_id": "ce33a2b9-cf20-447d-9309-c202ca558b16",
       "event_type": "policy.reserved",
       "has_event_hash": true,
       "has_previous_hash": true,
-      "intent_id": "6cc7a545-7d1e-4cb7-b56f-efe863a4245f",
-      "ledger_entry_id": "1d9dabf8-3379-42db-8904-a4be05ce500a",
+      "intent_id": "ab60311c-a6ca-47cd-b7e1-aa70e9a83da4",
+      "ledger_entry_id": "2a5c5ba3-67a4-4bac-93e4-e154c863e277",
       "payload_keys": [
         "guards",
         "reservation_token_count"
       ]
     },
     {
-      "correlation_id": "audit-benchmark-36cd3c60b345483ba3c6253eefd8334a",
-      "event_id": "ea9e2db5-4e55-47fc-ba06-0c3c8f678ff9",
+      "correlation_id": "audit-benchmark-98f88fd0fbf8421fa54a0a0cf4648d47",
+      "event_id": "e8e579df-e649-4056-8925-277517317270",
       "event_type": "execution.attempted",
       "has_event_hash": true,
       "has_previous_hash": true,
-      "intent_id": "6cc7a545-7d1e-4cb7-b56f-efe863a4245f",
-      "ledger_entry_id": "1d9dabf8-3379-42db-8904-a4be05ce500a",
+      "intent_id": "ab60311c-a6ca-47cd-b7e1-aa70e9a83da4",
+      "ledger_entry_id": "2a5c5ba3-67a4-4bac-93e4-e154c863e277",
       "payload_keys": [
         "amount",
         "recipient",
@@ -90,13 +90,13 @@
       ]
     },
     {
-      "correlation_id": "audit-benchmark-36cd3c60b345483ba3c6253eefd8334a",
-      "event_id": "1ea7db83-ca81-4dae-87da-2d3d97429ba0",
+      "correlation_id": "audit-benchmark-98f88fd0fbf8421fa54a0a0cf4648d47",
+      "event_id": "c1023811-5569-4279-88c9-fe6269f05068",
       "event_type": "payment.outcome_recorded",
       "has_event_hash": true,
       "has_previous_hash": true,
-      "intent_id": "6cc7a545-7d1e-4cb7-b56f-efe863a4245f",
-      "ledger_entry_id": "1d9dabf8-3379-42db-8904-a4be05ce500a",
+      "intent_id": "ab60311c-a6ca-47cd-b7e1-aa70e9a83da4",
+      "ledger_entry_id": "2a5c5ba3-67a4-4bac-93e4-e154c863e277",
       "payload_keys": [
         "blockchain_tx",
         "status",
@@ -105,12 +105,12 @@
       ]
     },
     {
-      "correlation_id": "audit-benchmark-36cd3c60b345483ba3c6253eefd8334a",
-      "event_id": "4b97f6af-d0fc-4fdc-a702-8e2e4a5da1cc",
+      "correlation_id": "audit-benchmark-98f88fd0fbf8421fa54a0a0cf4648d47",
+      "event_id": "b9b2452a-f4fa-4eea-86e9-fe787d03b880",
       "event_type": "intent.succeeded",
       "has_event_hash": true,
       "has_previous_hash": true,
-      "intent_id": "6cc7a545-7d1e-4cb7-b56f-efe863a4245f",
+      "intent_id": "ab60311c-a6ca-47cd-b7e1-aa70e9a83da4",
       "ledger_entry_id": null,
       "payload_keys": [
         "status"
@@ -121,9 +121,9 @@
     "This executes a local artifact path with mocked payment execution, not live payment.",
     "This evaluates reconstruction from local buyer-side records, not independent audit immutability.",
     "Local hash verification detects modified event payloads, but it is not append-only storage, external anchoring, or a signed audit log.",
-    "This does not prove recipient-side reconciliation, external payment-service correctness, or provider finality."
+    "This does not prove external service reconciliation, external payment-service correctness, or provider finality."
   ],
-  "started_at": "2026-05-29T12:26:18.879194+00:00",
+  "started_at": "2026-05-29T12:41:38.579014+00:00",
   "summary": {
     "all_required_events_present": true,
     "authorization_digest_matches_intent": true,
