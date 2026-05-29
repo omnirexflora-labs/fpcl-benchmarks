@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="704" viewBox="0 0 760 704" role="img">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;font-size:14px;fill:#222}.title{font-size:18px;font-weight:700}.subtitle{font-size:12px;fill:#555}.small{font-size:12px;fill:#555}.axis{stroke:#333;stroke-width:1}.grid{stroke:#e5e7eb;stroke-width:1}.value{font-size:13px;font-weight:700}</style>
+<text x="28" y="32" class="title">Overspend Amount by Worker Count</text>
+<text x="28" y="51" class="subtitle">Single-process asyncio benchmark; bars show mean overspend by condition and worker count.</text>
+<line x1="306" y1="74" x2="666" y2="74" class="axis"/>
+<text x="24.0" y="99.0">Synthetic check-only, 10 workers</text>
+<rect x="306" y="82" width="0.0" height="22" fill="#b33f3f"/>
+<text x="314.0" y="98" text-anchor="start" class="value">0.00</text>
+<text x="24.0" y="145.0">Synthetic check-only, 20 workers</text>
+<rect x="306" y="128" width="14.4" height="22" fill="#b33f3f"/>
+<text x="328.4" y="144" text-anchor="start" class="value">20.00</text>
+<text x="24.0" y="191.0">Synthetic check-only, 50 workers</text>
+<rect x="306" y="174" width="144.0" height="22" fill="#b33f3f"/>
+<text x="458.0" y="190" text-anchor="start" class="value">200.00</text>
+<text x="24.0" y="237.0">Synthetic check-only, 100</text>
+<text x="24.0" y="250.0">workers</text>
+<rect x="306" y="220" width="360.0" height="22" fill="#b33f3f"/>
+<text x="658.0" y="236" text-anchor="end" class="value" style="fill:white">500.00</text>
+<text x="24.0" y="283.0">OmniClaw memory, 10 workers</text>
+<rect x="306" y="266" width="0.0" height="22" fill="#2f6f4e"/>
+<text x="314.0" y="282" text-anchor="start" class="value">0.00</text>
+<text x="24.0" y="329.0">OmniClaw memory, 20 workers</text>
+<rect x="306" y="312" width="0.0" height="22" fill="#2f6f4e"/>
+<text x="314.0" y="328" text-anchor="start" class="value">0.00</text>
+<text x="24.0" y="375.0">OmniClaw memory, 50 workers</text>
+<rect x="306" y="358" width="0.0" height="22" fill="#2f6f4e"/>
+<text x="314.0" y="374" text-anchor="start" class="value">0.00</text>
+<text x="24.0" y="421.0">OmniClaw memory, 100 workers</text>
+<rect x="306" y="404" width="0.0" height="22" fill="#2f6f4e"/>
+<text x="314.0" y="420" text-anchor="start" class="value">0.00</text>
+<text x="24.0" y="467.0">OmniClaw Redis, 10 workers</text>
+<rect x="306" y="450" width="0.0" height="22" fill="#2f5f9f"/>
+<text x="314.0" y="466" text-anchor="start" class="value">0.00</text>
+<text x="24.0" y="513.0">OmniClaw Redis, 20 workers</text>
+<rect x="306" y="496" width="0.0" height="22" fill="#2f5f9f"/>
+<text x="314.0" y="512" text-anchor="start" class="value">0.00</text>
+<text x="24.0" y="559.0">OmniClaw Redis, 50 workers</text>
+<rect x="306" y="542" width="0.0" height="22" fill="#2f5f9f"/>
+<text x="314.0" y="558" text-anchor="start" class="value">0.00</text>
+<text x="24.0" y="605.0">OmniClaw Redis, 100 workers</text>
+<rect x="306" y="588" width="0.0" height="22" fill="#2f5f9f"/>
+<text x="314.0" y="604" text-anchor="start" class="value">0.00</text>
+<text x="28" y="676" class="small">OmniClaw rows are artifact paths; synthetic check-only is a negative control.</text>
+</svg>

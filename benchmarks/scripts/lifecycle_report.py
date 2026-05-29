@@ -117,23 +117,23 @@ def write_matrix_svg(payload: dict[str, Any], output_path: Path) -> None:
         for event in payload["events"]
         if event["accepted"]
     }
-    cell = 86
-    left = 190
-    top = 115
+    cell = 62
+    left = 160
+    top = 102
     width = left + len(states) * cell + 40
     height = top + len(states) * cell + 80
     svg = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
         f'viewBox="0 0 {width} {height}" role="img">',
         '<rect width="100%" height="100%" fill="white"/>',
-        '<style>text{font-family:Arial,sans-serif;font-size:12px;fill:#222}.title{font-size:16px;font-weight:700}.small{font-size:10px}.axis{font-weight:700}</style>',
+        '<style>text{font-family:Arial,sans-serif;font-size:12px;fill:#222}.title{font-size:17px;font-weight:700}.small{font-size:10px}.axis{font-weight:700}</style>',
         '<text x="30" y="32" class="title">Payment-Intent Transition Matrix</text>',
     ]
     for index, state in enumerate(states):
         x = left + index * cell + cell / 2
         svg.append(
-            f'<text x="{x:.1f}" y="92" text-anchor="end" class="small" '
-            f'transform="rotate(-35 {x:.1f} 92)">{_short_state(state)}</text>'
+            f'<text x="{x:.1f}" y="84" text-anchor="end" class="small" '
+            f'transform="rotate(-35 {x:.1f} 84)">{_short_state(state)}</text>'
         )
         y = top + index * cell + cell / 2 + 4
         svg.append(

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="432" viewBox="0 0 740 432" role="img">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;font-size:14px;fill:#222}.title{font-size:18px;font-weight:700}.subtitle{font-size:12px;fill:#555}.small{font-size:12px;fill:#555}.axis{stroke:#333;stroke-width:1}.grid{stroke:#e5e7eb;stroke-width:1}.value{font-size:13px;font-weight:700}</style>
+<text x="28" y="32" class="title">Unique Operation Identities by Condition</text>
+<text x="28" y="51" class="subtitle">Local deterministic simulator; not exactly-once external payment evidence.</text>
+<text x="280" y="64" class="small">Unique keys</text>
+<line x1="280" y1="74" x2="620" y2="74" class="axis"/>
+<text x="24.0" y="98.0">Synthetic UUID retry</text>
+<rect x="280" y="80" width="340.0" height="24" fill="#b33f3f"/>
+<text x="612.0" y="97" text-anchor="end" class="value" style="fill:white">5</text>
+<text x="24.0" y="156.0">Deterministic same request</text>
+<rect x="280" y="138" width="68.0" height="24" fill="#2f6f4e"/>
+<text x="356.0" y="155" text-anchor="start" class="value">1</text>
+<text x="24.0" y="214.0">Numeric normalization</text>
+<rect x="280" y="196" width="68.0" height="24" fill="#4c7f64"/>
+<text x="356.0" y="213" text-anchor="start" class="value">1</text>
+<text x="24.0" y="272.0">Semantic separation</text>
+<rect x="280" y="254" width="340.0" height="24" fill="#7a5c9f"/>
+<text x="612.0" y="271" text-anchor="end" class="value" style="fill:white">5</text>
+<text x="24.0" y="330.0">x402 body normalization</text>
+<rect x="280" y="312" width="68.0" height="24" fill="#2f5f9f"/>
+<text x="356.0" y="329" text-anchor="start" class="value">1</text>
+<text x="28" y="408" class="small">Bars show local simulator counts for one benchmark run.</text>
+</svg>

@@ -11,6 +11,7 @@ import argparse
 import asyncio
 import hashlib
 import json
+import logging
 import os
 import platform
 import sys
@@ -199,11 +200,17 @@ async def _case_missing_budget_reservation_record() -> FailureCase:
 
     error = ""
     failed_closed = False
+    budget_logger = logging.getLogger("omniclaw.guards.budget")
+    previous_disabled = budget_logger.disabled
+    budget_logger.disabled = True
     try:
-        await guard.commit(token)
-    except RuntimeError as exc:
-        error = str(exc)
-        failed_closed = "commit failed" in error.lower()
+        try:
+            await guard.commit(token)
+        except RuntimeError as exc:
+            error = str(exc)
+            failed_closed = "commit failed" in error.lower()
+    finally:
+        budget_logger.disabled = previous_disabled
 
     reserved_counter = await storage.get(
         "guard_state",

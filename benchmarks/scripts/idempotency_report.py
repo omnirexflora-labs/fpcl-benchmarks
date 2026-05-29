@@ -153,12 +153,12 @@ def _write_bar_chart(
     field: str,
     y_label: str,
 ) -> None:
-    width = 1040
-    row_height = 54
-    top = 76
-    label_left = 28
-    bar_left = 350
-    chart_width = 560
+    width = 740
+    row_height = 58
+    top = 80
+    label_left = 24
+    bar_left = 280
+    chart_width = 340
     height = top + len(rows) * row_height + 62
     values = [float(getattr(row, field)) for row in rows]
     max_value = max(values + [1.0])
@@ -177,7 +177,7 @@ def _write_bar_chart(
         value = float(getattr(row, field))
         y = top + index * row_height
         bar_width = chart_width * (value / max_value)
-        svg.extend(wrapped_label(row.condition_label, x=label_left, y=y + 18, max_chars=34))
+        svg.extend(wrapped_label(row.condition_label, x=label_left, y=y + 18, max_chars=28))
         svg.append(
             f'<rect x="{bar_left}" y="{y}" width="{bar_width:.1f}" height="24" '
             f'fill="{CONDITION_COLORS[row.condition]}"/>'

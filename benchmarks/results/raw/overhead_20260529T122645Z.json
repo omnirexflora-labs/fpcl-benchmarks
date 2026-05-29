@@ -1,0 +1,157 @@
+{
+  "benchmark": "local_control_plane_overhead",
+  "completed_at": "2026-05-29T12:26:45.315260+00:00",
+  "config": {
+    "artifact_package": "omniclaw",
+    "artifact_requirement": "omniclaw==0.0.8",
+    "artifact_source": "PyPI",
+    "artifact_version": "0.0.8",
+    "iterations": 500,
+    "live_settlement": false,
+    "storage_backend": "in_memory",
+    "warmup_iterations": 50
+  },
+  "environment": {
+    "cpu_count": 4,
+    "machine": "x86_64",
+    "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.41",
+    "processor": "",
+    "python": "3.12.13 (main, May 19 2026, 23:48:44) [GCC 14.2.0]"
+  },
+  "limitations": [
+    "This measures local control-plane primitives, not live payment execution.",
+    "This does not include network latency, recipient endpoint latency, provider latency, or payment-rail finalization latency.",
+    "This does not evaluate crash recovery or distributed deployment overhead.",
+    "Microbenchmark values are local-machine descriptive measurements and should not be generalized as production latency."
+  ],
+  "results": [
+    {
+      "condition": "baseline_async_noop",
+      "description": "Async no-op baseline for measurement overhead.",
+      "iterations": 500,
+      "max_ms": 10.006214,
+      "mean_ms": 0.140213238,
+      "median_ms": 0.021789,
+      "min_ms": 0.002514,
+      "operations_per_second": 7131.994198721807,
+      "p95_ms": 0.30172794999999997,
+      "p99_ms": 4.0120780899999975
+    },
+    {
+      "condition": "idempotency_derivation",
+      "description": "Deterministic idempotency-key derivation.",
+      "iterations": 500,
+      "max_ms": 10.627465,
+      "mean_ms": 0.224655312,
+      "median_ms": 0.0497225,
+      "min_ms": 0.0,
+      "operations_per_second": 4451.263542791278,
+      "p95_ms": 0.6790454499999983,
+      "p99_ms": 4.367632359999985
+    },
+    {
+      "condition": "authorization_binding_verify",
+      "description": "HMAC authorization binding and verification.",
+      "iterations": 500,
+      "max_ms": 9.88498,
+      "mean_ms": 0.33013381199999997,
+      "median_ms": 0.0695555,
+      "min_ms": 0.0,
+      "operations_per_second": 3029.074768021641,
+      "p95_ms": 1.4924405499999969,
+      "p99_ms": 5.746537379999995
+    },
+    {
+      "condition": "budget_check_memory",
+      "description": "BudgetGuard local check using in-memory storage.",
+      "iterations": 500,
+      "max_ms": 4.899053,
+      "mean_ms": 0.17554969399999998,
+      "median_ms": 0.057264,
+      "min_ms": 0.0,
+      "operations_per_second": 5696.392726267014,
+      "p95_ms": 0.4100004999999998,
+      "p99_ms": 3.40069656
+    },
+    {
+      "condition": "budget_reserve_commit_memory",
+      "description": "Budget reservation and commit using GuardChain and in-memory storage.",
+      "iterations": 500,
+      "max_ms": 10.787244,
+      "mean_ms": 0.731395676,
+      "median_ms": 0.25168500000000005,
+      "min_ms": 0.0,
+      "operations_per_second": 1367.248990955205,
+      "p95_ms": 3.2170393999999933,
+      "p99_ms": 7.0941140399999965
+    },
+    {
+      "condition": "trust_policy_evaluation",
+      "description": "Local PolicyEngine trust verdict evaluation.",
+      "iterations": 500,
+      "max_ms": 9.205626,
+      "mean_ms": 0.196120776,
+      "median_ms": 0.0386885,
+      "min_ms": 0.0,
+      "operations_per_second": 5098.898854040839,
+      "p95_ms": 0.4702537499999976,
+      "p99_ms": 5.168247819999998
+    },
+    {
+      "condition": "route_detect_transfer",
+      "description": "Local route detection for direct transfer address.",
+      "iterations": 500,
+      "max_ms": 2.970494,
+      "mean_ms": 0.11287039,
+      "median_ms": 0.037152,
+      "min_ms": 0.0,
+      "operations_per_second": 8859.719542034009,
+      "p95_ms": 0.4368314499999998,
+      "p99_ms": 1.3836067999999988
+    },
+    {
+      "condition": "route_detect_x402_exact",
+      "description": "Local route detection for x402 exact URL path.",
+      "iterations": 500,
+      "max_ms": 4.382553,
+      "mean_ms": 0.131769362,
+      "median_ms": 0.038828,
+      "min_ms": 0.0,
+      "operations_per_second": 7589.017544154156,
+      "p95_ms": 0.43874429999999703,
+      "p99_ms": 2.1840954199999962
+    },
+    {
+      "condition": "route_detect_x402_gateway",
+      "description": "Local route detection for x402 Gateway/nanopayment URL path.",
+      "iterations": 500,
+      "max_ms": 6.077025,
+      "mean_ms": 0.12917260200000003,
+      "median_ms": 0.026537,
+      "min_ms": 0.0,
+      "operations_per_second": 7741.579750789566,
+      "p95_ms": 0.3695793499999997,
+      "p99_ms": 2.924584579999999
+    },
+    {
+      "condition": "combined_local_controls",
+      "description": "Idempotency, authorization, trust, reservation, route detection, and commit.",
+      "iterations": 500,
+      "max_ms": 34.969072,
+      "mean_ms": 2.448246588,
+      "median_ms": 0.6698554999999999,
+      "min_ms": 0.0,
+      "operations_per_second": 408.45558813457234,
+      "p95_ms": 8.968632599999985,
+      "p99_ms": 15.97867473
+    }
+  ],
+  "started_at": "2026-05-29T12:26:42.123650+00:00",
+  "summary": {
+    "conditions": 10,
+    "fastest_condition": "baseline_async_noop",
+    "iterations_per_condition": 500,
+    "slowest_condition": "combined_local_controls",
+    "slowest_p95_ms": 8.968632599999985
+  }
+}

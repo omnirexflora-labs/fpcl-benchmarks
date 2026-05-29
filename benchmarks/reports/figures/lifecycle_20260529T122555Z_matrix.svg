@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="634" height="616" viewBox="0 0 634 616" role="img">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;font-size:12px;fill:#222}.title{font-size:17px;font-weight:700}.small{font-size:10px}.axis{font-weight:700}</style>
+<text x="30" y="32" class="title">Payment-Intent Transition Matrix</text>
+<text x="191.0" y="84" text-anchor="end" class="small" transform="rotate(-35 191.0 84)">AwaitingConfirmation</text>
+<text x="28" y="137.0" class="small">AwaitingConfirmation</text>
+<text x="253.0" y="84" text-anchor="end" class="small" transform="rotate(-35 253.0 84)">RequiresReview</text>
+<text x="28" y="199.0" class="small">RequiresReview</text>
+<text x="315.0" y="84" text-anchor="end" class="small" transform="rotate(-35 315.0 84)">Processing</text>
+<text x="28" y="261.0" class="small">Processing</text>
+<text x="377.0" y="84" text-anchor="end" class="small" transform="rotate(-35 377.0 84)">ExternalOutcomeCheck</text>
+<text x="28" y="323.0" class="small">ExternalOutcomeCheck</text>
+<text x="439.0" y="84" text-anchor="end" class="small" transform="rotate(-35 439.0 84)">Succeeded</text>
+<text x="28" y="385.0" class="small">Succeeded</text>
+<text x="501.0" y="84" text-anchor="end" class="small" transform="rotate(-35 501.0 84)">Canceled</text>
+<text x="28" y="447.0" class="small">Canceled</text>
+<text x="563.0" y="84" text-anchor="end" class="small" transform="rotate(-35 563.0 84)">Failed</text>
+<text x="28" y="509.0" class="small">Failed</text>
+<rect x="160" y="102" width="58" height="58" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="189.0" y="137.0" text-anchor="middle" fill="white">yes</text>
+<rect x="222" y="102" width="58" height="58" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="251.0" y="137.0" text-anchor="middle" fill="white">yes</text>
+<rect x="284" y="102" width="58" height="58" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="313.0" y="137.0" text-anchor="middle" fill="white">yes</text>
+<rect x="346" y="102" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="375.0" y="137.0" text-anchor="middle" fill="#333">no</text>
+<rect x="408" y="102" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="437.0" y="137.0" text-anchor="middle" fill="#333">no</text>
+<rect x="470" y="102" width="58" height="58" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="499.0" y="137.0" text-anchor="middle" fill="white">yes</text>
+<rect x="532" y="102" width="58" height="58" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="561.0" y="137.0" text-anchor="middle" fill="white">yes</text>
+<rect x="160" y="164" width="58" height="58" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="189.0" y="199.0" text-anchor="middle" fill="white">yes</text>
+<rect x="222" y="164" width="58" height="58" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="251.0" y="199.0" text-anchor="middle" fill="white">yes</text>
+<rect x="284" y="164" width="58" height="58" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="313.0" y="199.0" text-anchor="middle" fill="white">yes</text>
+<rect x="346" y="164" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="375.0" y="199.0" text-anchor="middle" fill="#333">no</text>
+<rect x="408" y="164" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="437.0" y="199.0" text-anchor="middle" fill="#333">no</text>
+<rect x="470" y="164" width="58" height="58" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="499.0" y="199.0" text-anchor="middle" fill="white">yes</text>
+<rect x="532" y="164" width="58" height="58" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="561.0" y="199.0" text-anchor="middle" fill="white">yes</text>
+<rect x="160" y="226" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="189.0" y="261.0" text-anchor="middle" fill="#333">no</text>
+<rect x="222" y="226" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="251.0" y="261.0" text-anchor="middle" fill="#333">no</text>
+<rect x="284" y="226" width="58" height="58" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="313.0" y="261.0" text-anchor="middle" fill="white">yes</text>
+<rect x="346" y="226" width="58" height="58" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="375.0" y="261.0" text-anchor="middle" fill="white">yes</text>
+<rect x="408" y="226" width="58" height="58" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="437.0" y="261.0" text-anchor="middle" fill="white">yes</text>
+<rect x="470" y="226" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="499.0" y="261.0" text-anchor="middle" fill="#333">no</text>
+<rect x="532" y="226" width="58" height="58" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="561.0" y="261.0" text-anchor="middle" fill="white">yes</text>
+<rect x="160" y="288" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="189.0" y="323.0" text-anchor="middle" fill="#333">no</text>
+<rect x="222" y="288" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="251.0" y="323.0" text-anchor="middle" fill="#333">no</text>
+<rect x="284" y="288" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="313.0" y="323.0" text-anchor="middle" fill="#333">no</text>
+<rect x="346" y="288" width="58" height="58" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="375.0" y="323.0" text-anchor="middle" fill="white">yes</text>
+<rect x="408" y="288" width="58" height="58" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="437.0" y="323.0" text-anchor="middle" fill="white">yes</text>
+<rect x="470" y="288" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="499.0" y="323.0" text-anchor="middle" fill="#333">no</text>
+<rect x="532" y="288" width="58" height="58" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="561.0" y="323.0" text-anchor="middle" fill="white">yes</text>
+<rect x="160" y="350" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="189.0" y="385.0" text-anchor="middle" fill="#333">no</text>
+<rect x="222" y="350" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="251.0" y="385.0" text-anchor="middle" fill="#333">no</text>
+<rect x="284" y="350" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="313.0" y="385.0" text-anchor="middle" fill="#333">no</text>
+<rect x="346" y="350" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="375.0" y="385.0" text-anchor="middle" fill="#333">no</text>
+<rect x="408" y="350" width="58" height="58" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="437.0" y="385.0" text-anchor="middle" fill="white">yes</text>
+<rect x="470" y="350" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="499.0" y="385.0" text-anchor="middle" fill="#333">no</text>
+<rect x="532" y="350" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="561.0" y="385.0" text-anchor="middle" fill="#333">no</text>
+<rect x="160" y="412" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="189.0" y="447.0" text-anchor="middle" fill="#333">no</text>
+<rect x="222" y="412" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="251.0" y="447.0" text-anchor="middle" fill="#333">no</text>
+<rect x="284" y="412" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="313.0" y="447.0" text-anchor="middle" fill="#333">no</text>
+<rect x="346" y="412" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="375.0" y="447.0" text-anchor="middle" fill="#333">no</text>
+<rect x="408" y="412" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="437.0" y="447.0" text-anchor="middle" fill="#333">no</text>
+<rect x="470" y="412" width="58" height="58" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="499.0" y="447.0" text-anchor="middle" fill="white">yes</text>
+<rect x="532" y="412" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="561.0" y="447.0" text-anchor="middle" fill="#333">no</text>
+<rect x="160" y="474" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="189.0" y="509.0" text-anchor="middle" fill="#333">no</text>
+<rect x="222" y="474" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="251.0" y="509.0" text-anchor="middle" fill="#333">no</text>
+<rect x="284" y="474" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="313.0" y="509.0" text-anchor="middle" fill="#333">no</text>
+<rect x="346" y="474" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="375.0" y="509.0" text-anchor="middle" fill="#333">no</text>
+<rect x="408" y="474" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="437.0" y="509.0" text-anchor="middle" fill="#333">no</text>
+<rect x="470" y="474" width="58" height="58" fill="#d9d9d9" stroke="#ffffff" stroke-width="2"/>
+<text x="499.0" y="509.0" text-anchor="middle" fill="#333">no</text>
+<rect x="532" y="474" width="58" height="58" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="561.0" y="509.0" text-anchor="middle" fill="white">yes</text>
+<text x="30" y="94" class="axis">From / To</text>
+<text x="30" y="591.0" class="small">Green = accepted, gray = rejected</text>
+</svg>

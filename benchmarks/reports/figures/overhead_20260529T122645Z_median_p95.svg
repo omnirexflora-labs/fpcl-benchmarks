@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="656" viewBox="0 0 1120 656" role="img">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;font-size:14px;fill:#222}.title{font-size:18px;font-weight:700}.subtitle{font-size:12px;fill:#555}.small{font-size:12px;fill:#555}.axis{stroke:#333;stroke-width:1}.grid{stroke:#e5e7eb;stroke-width:1}.value{font-size:13px;font-weight:700}</style>
+<text x="28" y="32" class="title">Median vs p95 Local Latency</text>
+<text x="28" y="51" class="subtitle">Local microbenchmark; p95 bar is drawn above median for each condition.</text>
+<text x="28.0" y="97.0">Async no-op baseline</text>
+<rect x="360" y="78" width="18.8" height="12" fill="#8aa7c7"/>
+<rect x="360" y="92" width="1.4" height="12" fill="#2f6f4e"/>
+<text x="386.8" y="89" text-anchor="start" class="small">0.3017 ms</text>
+<text x="28.0" y="147.0">Idempotency key derivation</text>
+<rect x="360" y="128" width="42.4" height="12" fill="#8aa7c7"/>
+<rect x="360" y="142" width="3.1" height="12" fill="#2f6f4e"/>
+<text x="410.4" y="139" text-anchor="start" class="small">0.6790 ms</text>
+<text x="28.0" y="197.0">Authorization binding check</text>
+<rect x="360" y="178" width="93.2" height="12" fill="#8aa7c7"/>
+<rect x="360" y="192" width="4.3" height="12" fill="#2f6f4e"/>
+<text x="461.2" y="189" text-anchor="start" class="small">1.4924 ms</text>
+<text x="28.0" y="247.0">Budget check (memory)</text>
+<rect x="360" y="228" width="25.6" height="12" fill="#8aa7c7"/>
+<rect x="360" y="242" width="3.6" height="12" fill="#2f6f4e"/>
+<text x="393.6" y="239" text-anchor="start" class="small">0.4100 ms</text>
+<text x="28.0" y="297.0">Budget reserve+commit (memory)</text>
+<rect x="360" y="278" width="200.9" height="12" fill="#8aa7c7"/>
+<rect x="360" y="292" width="15.7" height="12" fill="#2f6f4e"/>
+<text x="568.9" y="289" text-anchor="start" class="small">3.2170 ms</text>
+<text x="28.0" y="347.0">Trust policy evaluation</text>
+<rect x="360" y="328" width="29.4" height="12" fill="#8aa7c7"/>
+<rect x="360" y="342" width="2.4" height="12" fill="#2f6f4e"/>
+<text x="397.4" y="339" text-anchor="start" class="small">0.4703 ms</text>
+<text x="28.0" y="397.0">Direct transfer route detection</text>
+<rect x="360" y="378" width="27.3" height="12" fill="#8aa7c7"/>
+<rect x="360" y="392" width="2.3" height="12" fill="#2f6f4e"/>
+<text x="395.3" y="389" text-anchor="start" class="small">0.4368 ms</text>
+<text x="28.0" y="447.0">x402 exact route detection</text>
+<rect x="360" y="428" width="27.4" height="12" fill="#8aa7c7"/>
+<rect x="360" y="442" width="2.4" height="12" fill="#2f6f4e"/>
+<text x="395.4" y="439" text-anchor="start" class="small">0.4387 ms</text>
+<text x="28.0" y="497.0">x402 Gateway route detection</text>
+<rect x="360" y="478" width="23.1" height="12" fill="#8aa7c7"/>
+<rect x="360" y="492" width="1.7" height="12" fill="#2f6f4e"/>
+<text x="391.1" y="489" text-anchor="start" class="small">0.3696 ms</text>
+<text x="28.0" y="547.0">Combined local controls</text>
+<rect x="360" y="528" width="560.0" height="12" fill="#8aa7c7"/>
+<rect x="360" y="542" width="41.8" height="12" fill="#2f6f4e"/>
+<text x="912.0" y="539" text-anchor="end" class="small" style="fill:white">8.9686 ms</text>
+<rect x="360" y="604" width="16" height="10" fill="#8aa7c7"/>
+<text x="384" y="613" class="small">p95</text>
+<rect x="434" y="604" width="16" height="10" fill="#2f6f4e"/>
+<text x="458" y="613" class="small">median</text>
+<text x="28" y="634" class="small">Local microbenchmark; values are descriptive for this machine and run.</text>
+</svg>

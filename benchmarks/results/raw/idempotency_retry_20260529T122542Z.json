@@ -1,0 +1,499 @@
+{
+  "benchmark": "idempotency_retry_binding",
+  "started_at": "2026-05-29T12:25:42.287212+00:00",
+  "completed_at": "2026-05-29T12:25:42.299625+00:00",
+  "environment": {
+    "python": "3.12.13 (main, May 19 2026, 23:48:44) [GCC 14.2.0]",
+    "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "processor": "",
+    "cpu_count": 4
+  },
+  "config": {
+    "attempts": 5,
+    "artifact_package": "omniclaw",
+    "artifact_version": "0.0.8",
+    "artifact_requirement": "omniclaw==0.0.8",
+    "artifact_source": "PyPI"
+  },
+  "results": [
+    {
+      "name": "naive_uuid_per_attempt_retry",
+      "attempts": 5,
+      "unique_idempotency_keys": 5,
+      "provider_submissions": 5,
+      "deduplicated_attempts": 0,
+      "timeout_after_submission_count": 1,
+      "duplicate_submission_count": 4,
+      "false_collapse_count": 0,
+      "events": [
+        {
+          "attempt": 1,
+          "idempotency_key": "naive:1a4f3cca-ac30-4bb2-9a87-ec524572bf07",
+          "provider_submission_id": "submission-1",
+          "outcome": "timeout_after_submission",
+          "latency_ms": 0.3072780091315508,
+          "input_variant": {
+            "namespace": "transfer",
+            "wallet_id": "wallet-1",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc9e7595f5e4a0",
+            "amount": "1.00",
+            "purpose": "api-credit",
+            "destination_chain": "BASE-SEPOLIA"
+          }
+        },
+        {
+          "attempt": 2,
+          "idempotency_key": "naive:cdcd5877-52b6-495e-8afd-8ea0ffac993c",
+          "provider_submission_id": "submission-2",
+          "outcome": "submitted",
+          "latency_ms": 0.0662039965391159,
+          "input_variant": {
+            "namespace": "transfer",
+            "wallet_id": "wallet-1",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc9e7595f5e4a0",
+            "amount": "1.00",
+            "purpose": "api-credit",
+            "destination_chain": "BASE-SEPOLIA"
+          }
+        },
+        {
+          "attempt": 3,
+          "idempotency_key": "naive:339a03af-1129-44a6-9597-e0e70c160d23",
+          "provider_submission_id": "submission-3",
+          "outcome": "submitted",
+          "latency_ms": 0.03408000338822603,
+          "input_variant": {
+            "namespace": "transfer",
+            "wallet_id": "wallet-1",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc9e7595f5e4a0",
+            "amount": "1.00",
+            "purpose": "api-credit",
+            "destination_chain": "BASE-SEPOLIA"
+          }
+        },
+        {
+          "attempt": 4,
+          "idempotency_key": "naive:67f2f1f3-32fa-49aa-b272-1e7082fbdcdc",
+          "provider_submission_id": "submission-4",
+          "outcome": "submitted",
+          "latency_ms": 0.03324198769405484,
+          "input_variant": {
+            "namespace": "transfer",
+            "wallet_id": "wallet-1",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc9e7595f5e4a0",
+            "amount": "1.00",
+            "purpose": "api-credit",
+            "destination_chain": "BASE-SEPOLIA"
+          }
+        },
+        {
+          "attempt": 5,
+          "idempotency_key": "naive:bde9de16-8c93-44b8-9816-1bbfca82a531",
+          "provider_submission_id": "submission-5",
+          "outcome": "submitted",
+          "latency_ms": 0.0337999954354018,
+          "input_variant": {
+            "namespace": "transfer",
+            "wallet_id": "wallet-1",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc9e7595f5e4a0",
+            "amount": "1.00",
+            "purpose": "api-credit",
+            "destination_chain": "BASE-SEPOLIA"
+          }
+        }
+      ],
+      "notes": [
+        "Synthetic retry baseline that generates a new operation identity for every attempt.",
+        "This is a negative control, not a claim about all non-OmniClaw systems."
+      ]
+    },
+    {
+      "name": "deterministic_same_request_retry",
+      "attempts": 5,
+      "unique_idempotency_keys": 1,
+      "provider_submissions": 1,
+      "deduplicated_attempts": 4,
+      "timeout_after_submission_count": 1,
+      "duplicate_submission_count": 0,
+      "false_collapse_count": 0,
+      "events": [
+        {
+          "attempt": 1,
+          "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
+          "provider_submission_id": "submission-1",
+          "outcome": "timeout_after_submission",
+          "latency_ms": 0.20475900964811444,
+          "input_variant": {
+            "namespace": "transfer",
+            "wallet_id": "wallet-1",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc9e7595f5e4a0",
+            "amount": "1.00",
+            "purpose": "api-credit",
+            "destination_chain": "BASE-SEPOLIA"
+          }
+        },
+        {
+          "attempt": 2,
+          "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
+          "provider_submission_id": "submission-1",
+          "outcome": "deduplicated_replay",
+          "latency_ms": 0.0,
+          "input_variant": {
+            "namespace": "transfer",
+            "wallet_id": "wallet-1",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc9e7595f5e4a0",
+            "amount": "1.00",
+            "purpose": "api-credit",
+            "destination_chain": "BASE-SEPOLIA"
+          }
+        },
+        {
+          "attempt": 3,
+          "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
+          "provider_submission_id": "submission-1",
+          "outcome": "deduplicated_replay",
+          "latency_ms": 0.1405100047122687,
+          "input_variant": {
+            "namespace": "transfer",
+            "wallet_id": "wallet-1",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc9e7595f5e4a0",
+            "amount": "1.00",
+            "purpose": "api-credit",
+            "destination_chain": "BASE-SEPOLIA"
+          }
+        },
+        {
+          "attempt": 4,
+          "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
+          "provider_submission_id": "submission-1",
+          "outcome": "deduplicated_replay",
+          "latency_ms": 0.01983300899155438,
+          "input_variant": {
+            "namespace": "transfer",
+            "wallet_id": "wallet-1",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc9e7595f5e4a0",
+            "amount": "1.00",
+            "purpose": "api-credit",
+            "destination_chain": "BASE-SEPOLIA"
+          }
+        },
+        {
+          "attempt": 5,
+          "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
+          "provider_submission_id": "submission-1",
+          "outcome": "deduplicated_replay",
+          "latency_ms": 0.05112000508233905,
+          "input_variant": {
+            "namespace": "transfer",
+            "wallet_id": "wallet-1",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc9e7595f5e4a0",
+            "amount": "1.00",
+            "purpose": "api-credit",
+            "destination_chain": "BASE-SEPOLIA"
+          }
+        }
+      ],
+      "notes": [
+        "Same transfer request retried with deterministic business identity."
+      ]
+    },
+    {
+      "name": "deterministic_numeric_normalization_retry",
+      "attempts": 5,
+      "unique_idempotency_keys": 1,
+      "provider_submissions": 1,
+      "deduplicated_attempts": 4,
+      "timeout_after_submission_count": 1,
+      "duplicate_submission_count": 0,
+      "false_collapse_count": 0,
+      "events": [
+        {
+          "attempt": 1,
+          "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
+          "provider_submission_id": "submission-1",
+          "outcome": "timeout_after_submission",
+          "latency_ms": 0.04581300891004503,
+          "input_variant": {
+            "namespace": "transfer",
+            "wallet_id": "wallet-1",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc9e7595f5e4a0",
+            "amount": "1",
+            "purpose": "api-credit",
+            "destination_chain": "BASE-SEPOLIA"
+          }
+        },
+        {
+          "attempt": 2,
+          "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
+          "provider_submission_id": "submission-1",
+          "outcome": "deduplicated_replay",
+          "latency_ms": 0.04162199911661446,
+          "input_variant": {
+            "namespace": "transfer",
+            "wallet_id": "wallet-1",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc9e7595f5e4a0",
+            "amount": "1.0",
+            "purpose": "api-credit",
+            "destination_chain": "BASE-SEPOLIA"
+          }
+        },
+        {
+          "attempt": 3,
+          "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
+          "provider_submission_id": "submission-1",
+          "outcome": "deduplicated_replay",
+          "latency_ms": 0.014246004866436124,
+          "input_variant": {
+            "namespace": "transfer",
+            "wallet_id": "wallet-1",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc9e7595f5e4a0",
+            "amount": "1.00",
+            "purpose": "api-credit",
+            "destination_chain": "BASE-SEPOLIA"
+          }
+        },
+        {
+          "attempt": 4,
+          "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
+          "provider_submission_id": "submission-1",
+          "outcome": "deduplicated_replay",
+          "latency_ms": 0.04720900324173272,
+          "input_variant": {
+            "namespace": "transfer",
+            "wallet_id": "wallet-1",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc9e7595f5e4a0",
+            "amount": " 1.0000 ",
+            "purpose": "api-credit",
+            "destination_chain": "BASE-SEPOLIA"
+          }
+        },
+        {
+          "attempt": 5,
+          "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
+          "provider_submission_id": "submission-1",
+          "outcome": "deduplicated_replay",
+          "latency_ms": 0.043298001401126385,
+          "input_variant": {
+            "namespace": "transfer",
+            "wallet_id": "wallet-1",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc9e7595f5e4a0",
+            "amount": "1.000",
+            "purpose": "api-credit",
+            "destination_chain": "BASE-SEPOLIA"
+          }
+        }
+      ],
+      "notes": [
+        "Equivalent numeric amount variants retried under deterministic identity."
+      ]
+    },
+    {
+      "name": "deterministic_semantic_change_separation",
+      "attempts": 5,
+      "unique_idempotency_keys": 5,
+      "provider_submissions": 5,
+      "deduplicated_attempts": 0,
+      "timeout_after_submission_count": 1,
+      "duplicate_submission_count": 0,
+      "false_collapse_count": 0,
+      "events": [
+        {
+          "attempt": 1,
+          "idempotency_key": "omniclaw:transfer:0e458202227839ae8e96cb51b15eb35790de57283723c102c3688e39a6cbe187",
+          "provider_submission_id": "submission-1",
+          "outcome": "timeout_after_submission",
+          "latency_ms": 0.044136017095297575,
+          "input_variant": {
+            "namespace": "transfer",
+            "wallet_id": "wallet-1",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc9e7595f5e4a0",
+            "amount": "1",
+            "purpose": "api-credit",
+            "destination_chain": "BASE-SEPOLIA"
+          }
+        },
+        {
+          "attempt": 2,
+          "idempotency_key": "omniclaw:transfer:f9dad1a3bd661f97fead2b1a6f7d8f507f9f306228f0dee7345664afa67e55d9",
+          "provider_submission_id": "submission-2",
+          "outcome": "submitted",
+          "latency_ms": 0.043019012082368135,
+          "input_variant": {
+            "namespace": "transfer",
+            "wallet_id": "wallet-1",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc9e7595f5e4a0",
+            "amount": "2",
+            "purpose": "api-credit",
+            "destination_chain": "BASE-SEPOLIA"
+          }
+        },
+        {
+          "attempt": 3,
+          "idempotency_key": "omniclaw:transfer:4eff1e5cacb72c05bb8510aa057818ea75f9cb325fd163a5132b200f387d9e5b",
+          "provider_submission_id": "submission-3",
+          "outcome": "submitted",
+          "latency_ms": 0.040785002056509256,
+          "input_variant": {
+            "namespace": "transfer",
+            "wallet_id": "wallet-1",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc9e7595f5e4a0",
+            "amount": "3",
+            "purpose": "api-credit",
+            "destination_chain": "BASE-SEPOLIA"
+          }
+        },
+        {
+          "attempt": 4,
+          "idempotency_key": "omniclaw:transfer:7e9c8f0642a5a76d326a39f91ccb811dcbcbefe05e53e2422275653978804149",
+          "provider_submission_id": "submission-4",
+          "outcome": "submitted",
+          "latency_ms": 0.05195802077651024,
+          "input_variant": {
+            "namespace": "transfer",
+            "wallet_id": "wallet-1",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc9e7595f5e4a0",
+            "amount": "4",
+            "purpose": "api-credit",
+            "destination_chain": "BASE-SEPOLIA"
+          }
+        },
+        {
+          "attempt": 5,
+          "idempotency_key": "omniclaw:transfer:7c2c8a7663228422ad153664bd7a985d49c0637eb29ad5fbd59c0613b4428d8a",
+          "provider_submission_id": "submission-5",
+          "outcome": "submitted",
+          "latency_ms": 0.23325200891122222,
+          "input_variant": {
+            "namespace": "transfer",
+            "wallet_id": "wallet-1",
+            "recipient": "0x742d35Cc6634C0532925a3b844Bc9e7595f5e4a0",
+            "amount": "5",
+            "purpose": "api-credit",
+            "destination_chain": "BASE-SEPOLIA"
+          }
+        }
+      ],
+      "notes": [
+        "Semantically different payment amounts should not collapse to one identity."
+      ]
+    },
+    {
+      "name": "deterministic_x402_body_normalization_retry",
+      "attempts": 5,
+      "unique_idempotency_keys": 1,
+      "provider_submissions": 1,
+      "deduplicated_attempts": 4,
+      "timeout_after_submission_count": 1,
+      "duplicate_submission_count": 0,
+      "false_collapse_count": 0,
+      "events": [
+        {
+          "attempt": 1,
+          "idempotency_key": "omniclaw:x402:68e98d51c2d80c13b6193637408214acb4f8359047b4fe647a0f5c21c9cfa116",
+          "provider_submission_id": "submission-1",
+          "outcome": "timeout_after_submission",
+          "latency_ms": 0.08296500891447067,
+          "input_variant": {
+            "namespace": "x402",
+            "wallet_id": "wallet-1",
+            "url": "https://api.example.com/data",
+            "method": "POST",
+            "request_json": {
+              "query": "a",
+              "limit": 10
+            },
+            "request_body": null,
+            "network": "eip155:11155111"
+          }
+        },
+        {
+          "attempt": 2,
+          "idempotency_key": "omniclaw:x402:68e98d51c2d80c13b6193637408214acb4f8359047b4fe647a0f5c21c9cfa116",
+          "provider_submission_id": "submission-1",
+          "outcome": "deduplicated_replay",
+          "latency_ms": 0.055590004194527864,
+          "input_variant": {
+            "namespace": "x402",
+            "wallet_id": "wallet-1",
+            "url": "https://api.example.com/data",
+            "method": "POST",
+            "request_json": {
+              "limit": 10,
+              "query": "a"
+            },
+            "request_body": null,
+            "network": "eip155:11155111"
+          }
+        },
+        {
+          "attempt": 3,
+          "idempotency_key": "omniclaw:x402:68e98d51c2d80c13b6193637408214acb4f8359047b4fe647a0f5c21c9cfa116",
+          "provider_submission_id": "submission-1",
+          "outcome": "deduplicated_replay",
+          "latency_ms": 6.361495004966855,
+          "input_variant": {
+            "namespace": "x402",
+            "wallet_id": "wallet-1",
+            "url": "https://api.example.com/data",
+            "method": "POST",
+            "request_json": {
+              "limit": 10,
+              "query": "a"
+            },
+            "request_body": null,
+            "network": "eip155:11155111"
+          }
+        },
+        {
+          "attempt": 4,
+          "idempotency_key": "omniclaw:x402:68e98d51c2d80c13b6193637408214acb4f8359047b4fe647a0f5c21c9cfa116",
+          "provider_submission_id": "submission-1",
+          "outcome": "deduplicated_replay",
+          "latency_ms": 0.049722992116585374,
+          "input_variant": {
+            "namespace": "x402",
+            "wallet_id": "wallet-1",
+            "url": "https://api.example.com/data",
+            "method": "POST",
+            "request_json": {
+              "limit": 10,
+              "query": "a"
+            },
+            "request_body": null,
+            "network": "eip155:11155111"
+          }
+        },
+        {
+          "attempt": 5,
+          "idempotency_key": "omniclaw:x402:68e98d51c2d80c13b6193637408214acb4f8359047b4fe647a0f5c21c9cfa116",
+          "provider_submission_id": "submission-1",
+          "outcome": "deduplicated_replay",
+          "latency_ms": 0.3042059834115207,
+          "input_variant": {
+            "namespace": "x402",
+            "wallet_id": "wallet-1",
+            "url": "https://api.example.com/data",
+            "method": "POST",
+            "request_json": {
+              "limit": 10,
+              "query": "a"
+            },
+            "request_body": null,
+            "network": "eip155:11155111"
+          }
+        }
+      ],
+      "notes": [
+        "Equivalent x402 request JSON variants should bind to one identity."
+      ]
+    }
+  ],
+  "limitations": [
+    "This benchmark measures local operation identity binding, not live payment settlement.",
+    "The provider is a deterministic simulator that deduplicates by idempotency key.",
+    "The simulated provider stores deduplication state in memory and resets between conditions.",
+    "The benchmark does not prove exactly-once external execution under crash or provider ambiguity.",
+    "Naive UUID-per-attempt retry is a synthetic negative control."
+  ]
+}

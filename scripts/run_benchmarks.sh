@@ -11,7 +11,7 @@ AMOUNT="${AMOUNT:-6.00}"
 mkdir -p benchmarks/results/raw benchmarks/results/processed benchmarks/reports/tables benchmarks/reports/figures
 
 if [[ "${STORAGE_BACKENDS}" == *redis* ]]; then
-  python - <<'PY'
+  python3 - <<'PY'
 import os
 import redis
 
@@ -21,7 +21,7 @@ client.ping()
 PY
 fi
 
-python benchmarks/scenarios/concurrency.py \
+python3 benchmarks/scenarios/concurrency.py \
   --worker-counts "${WORKER_COUNTS}" \
   --trials "${TRIALS}" \
   --storage-backends "${STORAGE_BACKENDS}" \
@@ -30,13 +30,13 @@ python benchmarks/scenarios/concurrency.py \
   --amount "${AMOUNT}" \
   > /tmp/fpcl_concurrency.json
 
-python benchmarks/scenarios/idempotency_retry.py --attempts 5 > /tmp/fpcl_idempotency.json
-python benchmarks/scenarios/lifecycle.py > /tmp/fpcl_lifecycle.json
-python benchmarks/scenarios/trust_policy.py > /tmp/fpcl_trust.json
-python benchmarks/scenarios/audit_reconstruction.py > /tmp/fpcl_audit.json
-python benchmarks/scenarios/outcome_unknown.py > /tmp/fpcl_outcome.json
-python benchmarks/scenarios/overhead.py --iterations 500 --warmup-iterations 50 > /tmp/fpcl_overhead.json
-python benchmarks/scenarios/failure_injection.py > /tmp/fpcl_failure.json
+python3 benchmarks/scenarios/idempotency_retry.py --attempts 5 > /tmp/fpcl_idempotency.json
+python3 benchmarks/scenarios/lifecycle.py > /tmp/fpcl_lifecycle.json
+python3 benchmarks/scenarios/trust_policy.py > /tmp/fpcl_trust.json
+python3 benchmarks/scenarios/audit_reconstruction.py > /tmp/fpcl_audit.json
+python3 benchmarks/scenarios/outcome_unknown.py > /tmp/fpcl_outcome.json
+python3 benchmarks/scenarios/overhead.py --iterations 500 --warmup-iterations 50 > /tmp/fpcl_overhead.json
+python3 benchmarks/scenarios/failure_injection.py > /tmp/fpcl_failure.json
 
 bash scripts/generate_reports.sh
 

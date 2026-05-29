@@ -23,13 +23,13 @@ def header(width: int, height: int, title: str, subtitle: str | None = None) -> 
         f'viewBox="0 0 {width} {height}" role="img">',
         '<rect width="100%" height="100%" fill="white"/>',
         "<style>"
-        "text{font-family:Arial,sans-serif;font-size:12px;fill:#222}"
-        ".title{font-size:17px;font-weight:700}"
-        ".subtitle{font-size:11px;fill:#555}"
-        ".small{font-size:10px;fill:#555}"
+        "text{font-family:Arial,sans-serif;font-size:14px;fill:#222}"
+        ".title{font-size:18px;font-weight:700}"
+        ".subtitle{font-size:12px;fill:#555}"
+        ".small{font-size:12px;fill:#555}"
         ".axis{stroke:#333;stroke-width:1}"
         ".grid{stroke:#e5e7eb;stroke-width:1}"
-        ".value{font-size:11px;font-weight:700}"
+        ".value{font-size:13px;font-weight:700}"
         "</style>",
         f'<text x="28" y="32" class="title">{text(title)}</text>',
     ]

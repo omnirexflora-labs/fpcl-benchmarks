@@ -203,12 +203,12 @@ def _svg_footer() -> list[str]:
 
 
 def _write_overspend_bars(rows: list[SummaryRow], output_path: Path) -> None:
-    width = 1120
-    row_height = 42
-    top = 78
-    label_left = 28
-    bar_left = 390
-    chart_width = 560
+    width = 760
+    row_height = 46
+    top = 82
+    label_left = 24
+    bar_left = 306
+    chart_width = 360
     height = top + len(rows) * row_height + 70
     max_value = max([row.overspend_amount_mean for row in rows] + [1.0])
     chart_right = bar_left + chart_width
@@ -223,7 +223,7 @@ def _write_overspend_bars(rows: list[SummaryRow], output_path: Path) -> None:
     for index, row in enumerate(rows):
         y = top + index * row_height
         label = f"{row.condition_label}, {row.workers} workers"
-        svg.extend(wrapped_label(label, x=label_left, y=y + 17, max_chars=44))
+        svg.extend(wrapped_label(label, x=label_left, y=y + 17, max_chars=32))
         bar_width = chart_width * (row.overspend_amount_mean / max_value)
         svg.append(
             f'<rect x="{bar_left}" y="{y}" width="{bar_width:.1f}" height="22" '
@@ -240,12 +240,12 @@ def _write_overspend_bars(rows: list[SummaryRow], output_path: Path) -> None:
 
 
 def _write_latency_lines(rows: list[SummaryRow], output_path: Path) -> None:
-    width = 1120
-    row_height = 42
-    top = 78
-    label_left = 28
-    bar_left = 390
-    chart_width = 560
+    width = 760
+    row_height = 46
+    top = 82
+    label_left = 24
+    bar_left = 306
+    chart_width = 360
     height = top + len(rows) * row_height + 70
     max_latency = max([row.p95_latency_ms_mean for row in rows] + [1.0])
     chart_right = bar_left + chart_width
@@ -259,7 +259,7 @@ def _write_latency_lines(rows: list[SummaryRow], output_path: Path) -> None:
     for index, row in enumerate(rows):
         y = top + index * row_height
         label = f"{row.condition_label}, {row.workers} workers"
-        svg.extend(wrapped_label(label, x=label_left, y=y + 17, max_chars=44))
+        svg.extend(wrapped_label(label, x=label_left, y=y + 17, max_chars=32))
         bar_width = chart_width * (row.p95_latency_ms_mean / max_latency)
         svg.append(
             f'<rect x="{bar_left}" y="{y}" width="{bar_width:.1f}" height="22" '

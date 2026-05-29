@@ -163,10 +163,10 @@ def write_verdict_counts_svg(payload: dict[str, Any], output_path: Path) -> None
 def write_case_matrix_svg(payload: dict[str, Any], output_path: Path) -> None:
     cases = payload["cases"]
     verdict_order = ["APPROVED", "HELD", "BLOCKED"]
-    cell = 92
-    left = 390
-    top = 84
-    row_height = 48
+    cell = 82
+    left = 330
+    top = 82
+    row_height = 42
     width = left + len(verdict_order) * cell + 60
     height = top + len(cases) * row_height + 62
     colors = {
@@ -180,7 +180,7 @@ def write_case_matrix_svg(payload: dict[str, Any], output_path: Path) -> None:
         svg.append(f'<text x="{x:.1f}" y="63" text-anchor="middle" class="small">{verdict}</text>')
     for row, case in enumerate(cases):
         y = top + row * row_height
-        svg.extend(wrapped_label(display_case(case["case_id"]), x=28, y=y + 18, max_chars=44))
+        svg.extend(wrapped_label(display_case(case["case_id"]), x=28, y=y + 18, max_chars=34, max_lines=2))
         for column, verdict in enumerate(verdict_order):
             selected = case["actual_verdict"] == verdict
             x = left + column * cell
@@ -191,7 +191,7 @@ def write_case_matrix_svg(payload: dict[str, Any], output_path: Path) -> None:
             )
             if selected:
                 svg.append(
-                    f'<text x="{x + cell / 2 - 2:.1f}" y="{y + 25}" text-anchor="middle" '
+                    f'<text x="{x + cell / 2 - 2:.1f}" y="{y + 23}" text-anchor="middle" '
                     'fill="white" class="value">yes</text>'
                 )
     svg.append('<text x="28" y="63" class="value">Case / Verdict</text>')

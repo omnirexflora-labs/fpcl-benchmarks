@@ -1,8 +1,0 @@
-event_type,event_id,intent_id,ledger_entry_id,correlation_id,has_event_hash,has_previous_hash,payload_keys
-intent.authorized,4f7d022a-d276-4832-9e75-e843dcb092b7,8ab4a44d-73b9-4a00-a92d-cfa52bbb9d3b,,audit-benchmark-8af10be425a84adfb26020fd51d11456,True,False,"['authorization_digest', 'authorization_snapshot', 'policy_snapshot_hash', 'route']"
-intent.execution_started,b8e1dc5c-1785-4455-8256-679e653bdee8,8ab4a44d-73b9-4a00-a92d-cfa52bbb9d3b,,audit-benchmark-8af10be425a84adfb26020fd51d11456,True,True,['authorization_digest']
-payment.requested,3d1e010e-e7c1-4b4e-bca7-e3d8fa50c234,8ab4a44d-73b9-4a00-a92d-cfa52bbb9d3b,106b6a74-078b-4ad9-a70a-2a7c79a0b4b5,audit-benchmark-8af10be425a84adfb26020fd51d11456,True,True,"['amount', 'idempotency_key', 'purpose', 'recipient', 'trust']"
-policy.reserved,c2a04f7b-7657-420c-9061-5ba4c03ac19c,8ab4a44d-73b9-4a00-a92d-cfa52bbb9d3b,106b6a74-078b-4ad9-a70a-2a7c79a0b4b5,audit-benchmark-8af10be425a84adfb26020fd51d11456,True,True,"['guards', 'reservation_token_count']"
-execution.attempted,d2fcf823-6bfa-449b-a036-6a077ef78be5,8ab4a44d-73b9-4a00-a92d-cfa52bbb9d3b,106b6a74-078b-4ad9-a70a-2a7c79a0b4b5,audit-benchmark-8af10be425a84adfb26020fd51d11456,True,True,"['amount', 'recipient', 'route']"
-payment.outcome_recorded,f1ce5d22-b674-4d85-809e-ca374fc95ec9,8ab4a44d-73b9-4a00-a92d-cfa52bbb9d3b,106b6a74-078b-4ad9-a70a-2a7c79a0b4b5,audit-benchmark-8af10be425a84adfb26020fd51d11456,True,True,"['blockchain_tx', 'status', 'success', 'transaction_id']"
-intent.succeeded,43cc245c-2917-4814-92d2-54146c706f5c,8ab4a44d-73b9-4a00-a92d-cfa52bbb9d3b,,audit-benchmark-8af10be425a84adfb26020fd51d11456,True,True,['status']

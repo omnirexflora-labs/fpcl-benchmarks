@@ -45,17 +45,17 @@ docker compose up --build --abort-on-container-exit --exit-code-from benchmarks
 For a local Python environment:
 
 ```bash
-python -m venv .venv
+python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install -U pip
-python -m pip install -e .
+python3 -m pip install -U pip
+python3 -m pip install -e .
 scripts/run_benchmarks.sh
 ```
 
 The commands below show the underlying deterministic local benchmark set:
 
 ```bash
-python benchmarks/scenarios/concurrency.py \
+python3 benchmarks/scenarios/concurrency.py \
   --worker-counts 10,20,50,100 \
   --trials 5 \
   --storage-backends memory,redis \
@@ -63,26 +63,26 @@ python benchmarks/scenarios/concurrency.py \
   --budget 100.00 \
   --amount 6.00
 
-python benchmarks/scenarios/idempotency_retry.py --attempts 5
-python benchmarks/scenarios/lifecycle.py
-python benchmarks/scenarios/trust_policy.py
-python benchmarks/scenarios/audit_reconstruction.py
-python benchmarks/scenarios/outcome_unknown.py
-python benchmarks/scenarios/overhead.py --iterations 500 --warmup-iterations 50
-python benchmarks/scenarios/failure_injection.py
+python3 benchmarks/scenarios/idempotency_retry.py --attempts 5
+python3 benchmarks/scenarios/lifecycle.py
+python3 benchmarks/scenarios/trust_policy.py
+python3 benchmarks/scenarios/audit_reconstruction.py
+python3 benchmarks/scenarios/outcome_unknown.py
+python3 benchmarks/scenarios/overhead.py --iterations 500 --warmup-iterations 50
+python3 benchmarks/scenarios/failure_injection.py
 ```
 
 Generate tables and figures:
 
 ```bash
-python benchmarks/scripts/concurrency_report.py benchmarks/results/raw/<concurrency>.json
-python benchmarks/scripts/idempotency_report.py benchmarks/results/raw/<idempotency>.json
-python benchmarks/scripts/lifecycle_report.py benchmarks/results/raw/<lifecycle>.json
-python benchmarks/scripts/trust_policy_report.py benchmarks/results/raw/<trust>.json
-python benchmarks/scripts/audit_reconstruction_report.py benchmarks/results/raw/<audit>.json
-python benchmarks/scripts/outcome_unknown_report.py benchmarks/results/raw/<outcome>.json
-python benchmarks/scripts/overhead_report.py benchmarks/results/raw/<overhead>.json
-python benchmarks/scripts/failure_injection_report.py benchmarks/results/raw/<failure>.json
+python3 benchmarks/scripts/concurrency_report.py benchmarks/results/raw/<concurrency>.json
+python3 benchmarks/scripts/idempotency_report.py benchmarks/results/raw/<idempotency>.json
+python3 benchmarks/scripts/lifecycle_report.py benchmarks/results/raw/<lifecycle>.json
+python3 benchmarks/scripts/trust_policy_report.py benchmarks/results/raw/<trust>.json
+python3 benchmarks/scripts/audit_reconstruction_report.py benchmarks/results/raw/<audit>.json
+python3 benchmarks/scripts/outcome_unknown_report.py benchmarks/results/raw/<outcome>.json
+python3 benchmarks/scripts/overhead_report.py benchmarks/results/raw/<overhead>.json
+python3 benchmarks/scripts/failure_injection_report.py benchmarks/results/raw/<failure>.json
 ```
 
 Redis is optional for the concurrency benchmark. If Redis is unavailable, run

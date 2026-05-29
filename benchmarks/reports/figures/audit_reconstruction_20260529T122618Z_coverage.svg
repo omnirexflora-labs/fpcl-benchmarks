@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1008" height="250" viewBox="0 0 1008 250" role="img">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;font-size:14px;fill:#222}.title{font-size:18px;font-weight:700}.subtitle{font-size:12px;fill:#555}.small{font-size:12px;fill:#555}.axis{stroke:#333;stroke-width:1}.grid{stroke:#e5e7eb;stroke-width:1}.value{font-size:13px;font-weight:700}</style>
+<text x="28" y="32" class="title">Audit Reconstruction Event Coverage</text>
+<text x="28" y="51" class="subtitle">Local artifact records with mocked payment execution.</text>
+<rect x="42" y="82" width="124" height="54" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="104.0" y="115" text-anchor="middle" class="value">present</text>
+<text x="46.0" y="160.0">intent.</text>
+<text x="46.0" y="172.0">authorized</text>
+<rect x="174" y="82" width="124" height="54" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="236.0" y="115" text-anchor="middle" class="value">present</text>
+<text x="178.0" y="160.0">intent.</text>
+<text x="178.0" y="172.0">execution_</text>
+<text x="178.0" y="184.0">started</text>
+<rect x="306" y="82" width="124" height="54" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="368.0" y="115" text-anchor="middle" class="value">present</text>
+<text x="310.0" y="160.0">payment.</text>
+<text x="310.0" y="172.0">requested</text>
+<rect x="438" y="82" width="124" height="54" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="500.0" y="115" text-anchor="middle" class="value">present</text>
+<text x="442.0" y="160.0">policy. reserved</text>
+<rect x="570" y="82" width="124" height="54" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="632.0" y="115" text-anchor="middle" class="value">present</text>
+<text x="574.0" y="160.0">execution.</text>
+<text x="574.0" y="172.0">attempted</text>
+<rect x="702" y="82" width="124" height="54" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="764.0" y="115" text-anchor="middle" class="value">present</text>
+<text x="706.0" y="160.0">payment.</text>
+<text x="706.0" y="172.0">outcome_</text>
+<text x="706.0" y="184.0">recorded</text>
+<rect x="834" y="82" width="124" height="54" fill="#2f6f4e" stroke="#ffffff" stroke-width="2"/>
+<text x="896.0" y="115" text-anchor="middle" class="value">present</text>
+<text x="838.0" y="160.0">intent.</text>
+<text x="838.0" y="172.0">succeeded</text>
+<text x="28" y="222" class="small">Not independent audit immutability.</text>
+</svg>

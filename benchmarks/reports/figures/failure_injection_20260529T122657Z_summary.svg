@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="270" viewBox="0 0 920 270" role="img">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;font-size:14px;fill:#222}.title{font-size:18px;font-weight:700}.subtitle{font-size:12px;fill:#555}.small{font-size:12px;fill:#555}.axis{stroke:#333;stroke-width:1}.grid{stroke:#e5e7eb;stroke-width:1}.value{font-size:13px;font-weight:700}</style>
+<text x="28" y="32" class="title">Narrow Failure-Injection Summary</text>
+<text x="28.0" y="94.0">conservative behavior observed</text>
+<rect x="300" y="72" width="440.0" height="26" fill="#2f6f4e"/>
+<text x="732.0" y="92" text-anchor="end" class="value" style="fill:white">4</text>
+<text x="28.0" y="142.0">unresolved state observed</text>
+<rect x="300" y="120" width="440.0" height="26" fill="#2f6f4e"/>
+<text x="732.0" y="140" text-anchor="end" class="value" style="fill:white">4</text>
+<text x="28.0" y="190.0">requires manual recovery</text>
+<rect x="300" y="168" width="440.0" height="26" fill="#2f6f4e"/>
+<text x="732.0" y="188" text-anchor="end" class="value" style="fill:white">4</text>
+<text x="28" y="240" class="small">All counts are from local synthetic injections over 4 cases.</text>
+</svg>
