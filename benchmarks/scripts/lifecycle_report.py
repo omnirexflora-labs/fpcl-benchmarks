@@ -22,13 +22,13 @@ def _display_path(path: Path) -> str:
 
 def _short_state(value: str) -> str:
     return {
-        "requires_confirmation": "confirm",
-        "requires_review": "review",
-        "processing": "processing",
-        "requires_settlement_check": "settle_chk",
-        "succeeded": "succeeded",
-        "canceled": "canceled",
-        "failed": "failed",
+        "requires_confirmation": "AwaitingConfirmation",
+        "requires_review": "RequiresReview",
+        "processing": "Processing",
+        "requires_settlement_check": "ExternalOutcomeCheck",
+        "succeeded": "Succeeded",
+        "canceled": "Canceled",
+        "failed": "Failed",
     }.get(value, value)
 
 
@@ -117,11 +117,11 @@ def write_matrix_svg(payload: dict[str, Any], output_path: Path) -> None:
         for event in payload["events"]
         if event["accepted"]
     }
-    cell = 74
-    left = 165
-    top = 80
+    cell = 86
+    left = 190
+    top = 115
     width = left + len(states) * cell + 40
-    height = top + len(states) * cell + 70
+    height = top + len(states) * cell + 80
     svg = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
         f'viewBox="0 0 {width} {height}" role="img">',
@@ -132,8 +132,8 @@ def write_matrix_svg(payload: dict[str, Any], output_path: Path) -> None:
     for index, state in enumerate(states):
         x = left + index * cell + cell / 2
         svg.append(
-            f'<text x="{x:.1f}" y="64" text-anchor="middle" class="small">'
-            f'{_short_state(state)}</text>'
+            f'<text x="{x:.1f}" y="92" text-anchor="end" class="small" '
+            f'transform="rotate(-35 {x:.1f} 92)">{_short_state(state)}</text>'
         )
         y = top + index * cell + cell / 2 + 4
         svg.append(
@@ -154,7 +154,7 @@ def write_matrix_svg(payload: dict[str, Any], output_path: Path) -> None:
                 f'<text x="{x + cell / 2 - 2:.1f}" y="{y + cell / 2 + 4:.1f}" '
                 f'text-anchor="middle" fill="{"white" if ok else "#333"}">{label}</text>'
             )
-    svg.append('<text x="30" y="63" class="axis">From / To</text>')
+    svg.append('<text x="30" y="94" class="axis">From / To</text>')
     svg.append('<text x="30" y="{:.1f}" class="small">Green = accepted, gray = rejected</text>'.format(height - 25))
     svg.append("</svg>")
     output_path.write_text("\n".join(svg) + "\n")

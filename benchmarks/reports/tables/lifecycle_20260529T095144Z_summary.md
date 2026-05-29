@@ -19,15 +19,15 @@ Artifact: `omniclaw==0.0.8` (PyPI)
 
 Transition matrix:
 
-| From / To | confirm | review | processing | settle_chk | succeeded | canceled | failed |
+| From / To | AwaitingConfirmation | RequiresReview | Processing | ExternalOutcomeCheck | Succeeded | Canceled | Failed |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| confirm | yes | yes | yes | no | no | yes | yes |
-| review | yes | yes | yes | no | no | yes | yes |
-| processing | no | no | yes | yes | yes | no | yes |
-| settle_chk | no | no | no | yes | yes | no | yes |
-| succeeded | no | no | no | no | yes | no | no |
-| canceled | no | no | no | no | no | yes | no |
-| failed | no | no | no | no | no | no | yes |
+| AwaitingConfirmation | yes | yes | yes | no | no | yes | yes |
+| RequiresReview | yes | yes | yes | no | no | yes | yes |
+| Processing | no | no | yes | yes | yes | no | yes |
+| ExternalOutcomeCheck | no | no | no | yes | yes | no | yes |
+| Succeeded | no | no | no | no | yes | no | no |
+| Canceled | no | no | no | no | no | yes | no |
+| Failed | no | no | no | no | no | no | yes |
 
 Interpretation limits:
 
