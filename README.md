@@ -45,8 +45,9 @@ STORAGE_BACKENDS=memory scripts/run_benchmarks.sh
 
 ## Paper Artifacts
 
+- Paper repository: <https://github.com/omnirexflora-labs/fpcl-paper>
 - Implementation artifact: <https://pypi.org/project/omniclaw/0.0.8/>
-- Benchmark repository: <https://github.com/omnirexflora-labs/fpcl-benchmarks>
+- Benchmark release: <https://github.com/omnirexflora-labs/fpcl-benchmarks/releases/tag/v0.1.0>
 
 ## Scope
 
